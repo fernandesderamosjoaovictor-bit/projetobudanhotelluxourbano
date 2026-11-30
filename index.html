@@ -1,0 +1,1923 @@
+<!doctype html>
+<html lang="pt-BR" data-tema="escuro">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>BUDAN Hotel &amp; SPA | Jardim Europa, São Paulo</title>
+    <meta
+      name="description"
+      content="BUDAN Hotel &amp; SPA: 120 suítes-residência de 260 m² a 620 m² e um spa de 3.800 m² entre as árvores do Jardim Europa, em São Paulo. Reserve direto com a recepção."
+    />
+    <meta name="theme-color" content="#0d1828" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="BUDAN Hotel &amp; SPA" />
+    <meta property="og:description" content="Hotel e spa entre as árvores do Jardim Europa, em São Paulo." />
+    <meta property="og:image" content="./assets/og-budan.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- Ao publicar no domínio final, troque os caminhos de og:image e
+         canonical por endereços completos (https://seudominio.com.br/...). -->
+    <link rel="icon" href="./assets/favicon-budan.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+    <link rel="preload" href="./assets/boska-variable.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./assets/instrument-sans-latin-wght-normal-BbzFLZTg.woff2" as="font" type="font/woff2" crossorigin />
+    <!-- Antes da pintura: liga os estados iniciais das animações. Se o JS de
+         movimento não subir em 8s, desliga, para nada ficar invisível. -->
+    <script>
+      (function () {
+        var h = document.documentElement;
+        h.classList.add('js');
+        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          h.classList.add('js-motion');
+          setTimeout(function () {
+            if (!window.__movimentoOk) h.classList.remove('js-motion');
+          }, 8000);
+        }
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Hotel",
+        "name": "BUDAN Hotel & SPA",
+        "description": "Hotel de luxo com 120 suítes-residência e spa de 3.800 m² no Jardim Europa, São Paulo (dados de exemplo).",
+        "address": { "@type": "PostalAddress", "addressLocality": "São Paulo", "addressRegion": "SP", "addressCountry": "BR" },
+        "numberOfRooms": 120,
+        "checkinTime": "15:00",
+        "checkoutTime": "12:00"
+      }
+    </script>
+    <script type="module" crossorigin src="./assets/budan-6.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/budan-7.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <!-- ======================================================================
+     NAVEGAÇÃO · menu fixo do topo (.nav) + menu de celular (#menu)
+     Fica FORA do <main>. Sobre o vídeo: transparente; depois de rolar:
+     fundo de vidro na cor da dobra. Links: #conceito #plantas #lazer
+     #localizacao #ficha. Botão "Reservar" -> WhatsApp (data-wa="nav").
+     ====================================================================== -->
+<header class="nav" data-nav>
+  <div class="nav__in wrap" data-nav-in>
+    <a class="nav-marca" href="#topo" data-rolar aria-label="BUDAN Hotel &amp; SPA, voltar ao início">
+      <span class="nav-marca__nome" aria-hidden="true">Budan</span>
+      <span class="nav-marca__risco" aria-hidden="true"></span>
+      <span class="nav-marca__sub" aria-hidden="true">Hotel &amp; SPA</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Principal">
+      <ul class="nav-links__lista" role="list">
+        <li><a class="nav-link" href="#conceito" data-rolar>O hotel</a></li>
+        <li><a class="nav-link" href="#plantas" data-rolar>Suítes</a></li>
+        <li><a class="nav-link" href="#lazer" data-rolar>Spa</a></li>
+        <li><a class="nav-link" href="#localizacao" data-rolar>Localização</a></li>
+        <li><a class="nav-link" href="#ficha" data-rolar>Informações</a></li>
+      </ul>
+    </nav>
+
+    <a class="btn btn--latao btn--pequeno nav-cta" data-wa="nav" href="#contato"
+      ><span class="btn__rotulo">Reservar</span></a
+    >
+
+    <button
+      class="nav-menu-btn"
+      type="button"
+      aria-expanded="false"
+      aria-controls="menu"
+      data-menu-abrir
+    >
+      <span class="sr-only">Abrir menu</span>
+      <span class="nav-tracos" aria-hidden="true" data-menu-tracos><span></span><span></span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Menu de telas pequenas: fora do header (o header usa transform e
+     backdrop-filter, que prenderiam um filho fixo). -->
+<div
+  class="menu"
+  id="menu"
+  role="dialog"
+  aria-modal="true"
+  aria-label="Menu"
+  hidden
+  data-menu
+  data-lenis-prevent
+>
+  <div class="menu__topo wrap">
+    <span class="nav-marca" aria-hidden="true">
+      <span class="nav-marca__nome">Budan</span>
+      <span class="nav-marca__risco"></span>
+      <span class="nav-marca__sub">Hotel &amp; SPA</span>
+    </span>
+    <button class="nav-menu-btn" type="button" data-menu-fechar>
+      <span class="sr-only">Fechar menu</span>
+      <span class="nav-tracos" aria-hidden="true" data-menu-x><span></span><span></span></span>
+    </button>
+  </div>
+
+  <nav class="menu__nav wrap" aria-label="Menu principal">
+    <ol class="menu__lista" role="list">
+      <li>
+        <a class="menu__link" href="#conceito"
+          ><span class="menu__n" aria-hidden="true">01</span
+          ><span class="menu__mascara"><span class="menu__t">O hotel</span></span></a
+        >
+      </li>
+      <li>
+        <a class="menu__link" href="#plantas"
+          ><span class="menu__n" aria-hidden="true">02</span
+          ><span class="menu__mascara"><span class="menu__t">Suítes</span></span></a
+        >
+      </li>
+      <li>
+        <a class="menu__link" href="#lazer"
+          ><span class="menu__n" aria-hidden="true">03</span
+          ><span class="menu__mascara"><span class="menu__t">Spa</span></span></a
+        >
+      </li>
+      <li>
+        <a class="menu__link" href="#localizacao"
+          ><span class="menu__n" aria-hidden="true">04</span
+          ><span class="menu__mascara"><span class="menu__t">Localização</span></span></a
+        >
+      </li>
+      <li>
+        <a class="menu__link" href="#ficha"
+          ><span class="menu__n" aria-hidden="true">05</span
+          ><span class="menu__mascara"><span class="menu__t">Informações</span></span></a
+        >
+      </li>
+    </ol>
+  </nav>
+
+  <div class="menu__pe wrap">
+    <a class="btn btn--latao menu__cta" data-wa="nav" href="#contato"
+      ><span class="btn__rotulo">Reservar</span
+      ><span class="btn__seta" aria-hidden="true"
+        ><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 8h10M9 4l4 4-4 4" /></svg></span
+    ></a>
+    <address class="menu__info">
+      <span class="menu__info-rotulo">Recepção 24 horas</span>
+      <span>Rua Exemplo, 000, Jardim Europa, São Paulo – SP</span>
+      <span>Check-in a partir das 15h, check-out até as 12h</span>
+    </address>
+  </div>
+</div>
+
+    <main id="conteudo">
+      <!-- ======================================================================
+     DOBRA 1 · TOPO / HERO (#topo) · vídeo do drone ao fundo
+     Imagem de capa (<picture>) aparece na hora; o vídeo entra por cima quando
+     carrega. Arquivos: topo-budan3-1600.mp4 (computador/tablet) e
+     topo-budan2-retrato.mp4 (celular), escolhidos pelo script. Sem vídeo em
+     "economia de dados" ou movimento reduzido. Nome BUDAN em Boska.
+     ====================================================================== -->
+<section id="topo" class="topo" data-dobra="topo" data-tema="escuro" aria-labelledby="topo-titulo">
+  <div class="topo-palco" data-topo-palco>
+    <div class="topo-midia" aria-hidden="true" data-topo-midia>
+      <div class="topo-midia__zoom" data-topo-zoom>
+        <picture class="topo-poster">
+          <source
+            media="(max-width: 767px) and (orientation: portrait)"
+            srcset="./assets/topo-budan2-retrato-poster.webp"
+            width="540"
+            height="960"
+          />
+          <img
+            src="./assets/topo-budan2-poster.webp"
+            alt=""
+            width="1600"
+            height="900"
+            fetchpriority="high"
+            decoding="async"
+          />
+        </picture>
+        <video
+          class="topo-video"
+          muted
+          playsinline
+          webkit-playsinline
+          loop
+          preload="none"
+          disablepictureinpicture
+          disableremoteplayback
+          tabindex="-1"
+          data-topo-video
+          data-src-retrato="./assets/topo-budan2-retrato.mp4"
+          data-src-paisagem="./assets/topo-budan3-1600.mp4"
+        ></video>
+      </div>
+      <div class="topo-veu"></div>
+      <div class="topo-sombra" data-topo-sombra></div>
+      <div class="topo-entrada" data-topo-entrada></div>
+    </div>
+
+    <div class="topo-conteudo wrap">
+      <div class="topo-chamada grade-12">
+        <div class="topo-esq" data-topo-esq>
+          <div class="topo-selo-c" data-topo-sai>
+            <p class="selo topo-selo" data-topo-entra>Hotel de luxo no Jardim Europa</p>
+          </div>
+          <h1 id="topo-titulo" class="topo-titulo">
+            <span class="sr-only">BUDAN Hotel &amp; SPA</span>
+            <span class="topo-nome" aria-hidden="true" data-topo-nome
+              ><span class="topo-letra" data-topo-letra
+                ><span class="topo-letra__mask" data-topo-mask><span class="topo-letra__in" data-topo-in>B</span></span></span
+              ><span class="topo-letra" data-topo-letra
+                ><span class="topo-letra__mask" data-topo-mask><span class="topo-letra__in" data-topo-in>U</span></span></span
+              ><span class="topo-letra" data-topo-letra
+                ><span class="topo-letra__mask" data-topo-mask><span class="topo-letra__in" data-topo-in>D</span></span></span
+              ><span class="topo-letra" data-topo-letra
+                ><span class="topo-letra__mask" data-topo-mask><span class="topo-letra__in" data-topo-in>A</span></span></span
+              ><span class="topo-letra" data-topo-letra
+                ><span class="topo-letra__mask" data-topo-mask><span class="topo-letra__in" data-topo-in>N</span></span></span
+            ></span>
+            <span class="topo-sub" aria-hidden="true" data-topo-sub
+              ><span class="topo-sub__in" data-topo-sub-in>Hotel &amp; SPA</span></span
+            >
+          </h1>
+        </div>
+
+        <div class="topo-dir" data-topo-sai>
+          <p class="topo-apoio" data-topo-entra>
+            120 suítes-residência de 260&nbsp;m² a 620&nbsp;m², entre as copas do Jardim Europa, e um spa de 3.800&nbsp;m² em dois andares.
+          </p>
+          <div class="topo-ctas" data-topo-entra>
+            <a class="btn btn--latao topo-cta" data-wa="topo" href="#contato"
+              ><span class="btn__rotulo">Reservar estadia</span
+              ><span class="btn__seta" aria-hidden="true"
+                ><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 8h10M9 4l4 4-4 4" /></svg></span
+            ></a>
+            <a class="link-seta topo-link" href="#plantas" data-rolar
+              ><span>Ver suítes</span
+              ><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 8h10M9 4l4 4-4 4" /></svg
+            ></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="topo-rodape" data-topo-sai>
+        <ul class="topo-fatos" role="list">
+          <li class="topo-fato" data-topo-entra>120 suítes-residência</li>
+          <li class="topo-fato" data-topo-entra>Spa de 3.800 m²</li>
+          <li class="topo-fato" data-topo-entra>Recepção 24 horas</li>
+        </ul>
+        <div class="topo-role" aria-hidden="true" data-topo-entra>
+          <span class="topo-role__txt">Role</span>
+          <span class="topo-role__fio"><span></span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <!-- ======================================================================
+     DOBRA 2 · O HOTEL (#conceito) · fundo linho, tinta terra
+     Título, foto da fachada (fachada-budan-*.webp), texto, foto do quarto
+     (suite-*.webp), números (120 suítes / 24 andares / 60%) e a "janela":
+     a foto da sala (living-*.webp) abre até a tela inteira ao rolar.
+     ====================================================================== -->
+<section id="conceito" class="conceito" data-dobra="conceito" data-tema="claro" aria-labelledby="conceito-titulo">
+  <div class="conc-corpo">
+    <div class="wrap">
+      <header class="conc-cabeca grade-12">
+        <p class="rotulo conc-rotulo">O hotel</p>
+        <h2 id="conceito-titulo" class="conc-titulo" data-split>Um hotel para desacelerar entre as árvores.</h2>
+      </header>
+
+      <div class="conc-grade grade-12">
+        <figure class="conc-fachada">
+          <div class="foto conc-fachada__foto" data-foto>
+            <div data-parallax="40">
+              <img
+                src="./assets/fachada-budan-808.webp"
+                srcset="./assets/fachada-budan-404.webp 404w, ./assets/fachada-budan-808.webp 808w"
+                sizes="(min-width: 1024px) 40vw, 100vw"
+                width="808"
+                height="1008"
+                alt="Fachada branca do hotel, com varandas ovais e jardins em todos os andares, vista da rua arborizada (perspectiva ilustrativa)"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+          <figcaption class="conc-legenda">Fachada (perspectiva ilustrativa)</figcaption>
+        </figure>
+
+        <div class="conc-texto">
+          <p class="conc-lead" data-reveal>
+            Uma torre curva, recuada num terreno de 9.500&nbsp;m², deixa o chão para o jardim: 60% da área é verde, com espécies da Mata Atlântica.
+          </p>
+          <p class="conc-p" data-reveal data-reveal-delay="0.08">
+            São cinco suítes por andar, todas com varanda oval ajardinada e janelas do piso ao teto. O silêncio de uma casa de campo, a oito minutos a pé da Oscar Freire.
+          </p>
+          <a class="link-seta conc-link" data-wa="conceito" href="#contato" data-reveal data-reveal-delay="0.16"
+            ><span>Falar com a recepção</span
+            ><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 8h10M9 4l4 4-4 4" /></svg
+          ></a>
+        </div>
+
+        <figure class="conc-suite">
+          <div class="foto conc-suite__foto" data-foto>
+            <img
+              src="./assets/suite-800-DLPRf7QR.webp"
+              srcset="./assets/suite-480-C4tuS6Tr.webp 480w, ./assets/suite-800-DLPRf7QR.webp 800w, ./assets/suite-1200-CK0NE4-e.webp 1200w"
+              sizes="(min-width: 1024px) 22vw, 56vw"
+              width="1856"
+              height="2304"
+              alt="Quarto de suíte com janela do piso ao teto voltada para as árvores (perspectiva ilustrativa)"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <figcaption class="conc-legenda">Quarto de suíte (perspectiva ilustrativa)</figcaption>
+        </figure>
+      </div>
+
+      <ul class="conc-numeros grade-12" role="list">
+        <li class="conc-numero" data-reveal>
+          <span class="num conc-numero__v" data-contar="120">120</span>
+          <span class="conc-numero__r">suítes-residência</span>
+        </li>
+        <li class="conc-numero" data-reveal data-reveal-delay="0.08">
+          <span class="num conc-numero__v" data-contar="24">24</span>
+          <span class="conc-numero__r">andares</span>
+        </li>
+        <li class="conc-numero" data-reveal data-reveal-delay="0.16">
+          <span class="num conc-numero__v" data-contar="60" data-sufixo="%">60%</span>
+          <span class="conc-numero__r">de área ajardinada</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- JANELA: zona escura. O palco (100svh) fica preso no desktop e a foto
+       abre de uma janela 4:5 nas 4 colunas centrais até a tela inteira. -->
+  <div class="conc-janela" data-tema-zona="escuro" data-conc-janela>
+    <div class="conc-janela__palco" data-janela-palco>
+      <div class="conc-janela__quadro" data-janela-quadro>
+        <img
+          class="conc-janela__img"
+          src="./assets/living-1600-BisItT-F.webp"
+          srcset="./assets/living-800-DzbAjFZO.webp 800w, ./assets/living-1200-2XHr5slS.webp 1200w, ./assets/living-1600-BisItT-F.webp 1600w, ./assets/living-2400-BSc9tIZG.webp 2400w"
+          sizes="(max-aspect-ratio: 16/9) 178vh, 100vw"
+          width="2400"
+          height="1340"
+          alt="Sala de estar de suíte com janelas do piso ao teto abertas para as copas das árvores, sofá verde e piso de travertino (perspectiva ilustrativa)"
+          loading="lazy"
+          decoding="async"
+          data-janela-img
+        />
+        <div class="conc-janela__veu" data-janela-veu></div>
+      </div>
+
+      <div class="conc-janela__guia wrap grade-12" aria-hidden="true">
+        <span class="conc-janela__alvo" data-janela-alvo></span>
+      </div>
+
+      <div class="conc-janela__texto wrap">
+        <p class="conc-janela__frase" data-janela-frase>Todas as suítes com vista para as copas.</p>
+        <p class="conc-janela__rotulo" data-janela-rotulo>
+          Sala da Suíte Jequitibá, 340&nbsp;m² (perspectiva ilustrativa)
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <!-- ======================================================================
+     DOBRA 3 · SUÍTES (#plantas) · fundo azul noite
+     Abas Ipê 260 m² / Jequitibá 340 m² / Cobertura 620 m². Os ids internos
+     continuam 180/240/420 (data-tipo, data-plano); o script troca para os
+     números exibidos (mapa bdA no budan-*.js). Cada planta é SVG em código;
+     cada ambiente é um <g class="pl-amb"> com data-nome e data-m2, e a lista
+     .pl-lista abaixo repete os mesmos ambientes como botões.
+     ====================================================================== -->
+<section id="plantas" class="plantas" data-dobra="plantas" data-tema="escuro" aria-labelledby="plantas-titulo">
+  <div class="wrap">
+    <header class="pl-cabeca grade-12">
+      <div class="cabeca pl-cabeca__titulo">
+        <p class="rotulo" data-reveal>Suítes</p>
+        <h2 id="plantas-titulo" data-split>Três suítes, cada uma com a sua vista.</h2>
+      </div>
+      <p class="pl-apoio" data-reveal data-reveal-delay="0.1">
+        Da Suíte Ipê, com 260&nbsp;m² e quatro quartos, à Cobertura Dossel, duplex de 620&nbsp;m² com piscina privativa. Escolha uma e percorra os ambientes.
+      </p>
+    </header>
+
+    <div class="pl-abas-faixa" data-reveal data-reveal-delay="0.05">
+      <div class="pl-abas" role="tablist" aria-label="Suítes">
+        <button type="button" class="pl-aba" role="tab" id="pl-aba-180" data-tipo="180" aria-selected="true" aria-controls="pl-painel">Ipê, 260&nbsp;m²</button>
+        <button type="button" class="pl-aba" role="tab" id="pl-aba-240" data-tipo="240" aria-selected="false" aria-controls="pl-painel" tabindex="-1">Jequitibá, 340&nbsp;m²</button>
+        <button type="button" class="pl-aba" role="tab" id="pl-aba-420" data-tipo="420" aria-selected="false" aria-controls="pl-painel" tabindex="-1">Cobertura, 620&nbsp;m²</button>
+        <span class="pl-abas__marca" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <div class="pl-painel grade-12" id="pl-painel" role="tabpanel" aria-labelledby="pl-aba-180">
+      <div class="pl-info pl-info--topo" data-reveal>
+        <div class="pl-medida">
+          <button type="button" class="pl-num num" aria-label="260 m². Ver a próxima suíte, 340 m²">
+            <span class="pl-num__v" aria-hidden="true">260</span><small aria-hidden="true">m²</small>
+            <span class="pl-num__dica" aria-hidden="true">Ver <span class="pl-num__prox">340&nbsp;m²</span> <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+          </button>
+          <figure class="pl-torre" data-tipo="180" aria-hidden="true">
+            <svg class="pl-torre__svg" viewBox="0 0 44 132" aria-hidden="true" focusable="false">
+                <path class="pl-torre__linha" d="M5 17.2V126M39 17.2V126M5 17.2H39M10 17.2V11.5H34V17.2M0 126H44"/>
+                <rect class="pl-torre__terreo" x="7" y="118.6" width="30" height="7.4"/>
+                <rect class="pl-torre__and t-180" style="--i:1" x="7" y="113.8" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-240" style="--i:1" x="23" y="113.8" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-180" style="--i:2" x="7" y="109.6" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-240" style="--i:2" x="23" y="109.6" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-180" style="--i:3" x="7" y="105.4" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-240" style="--i:3" x="23" y="105.4" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-180" style="--i:4" x="7" y="101.2" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-240" style="--i:4" x="23" y="101.2" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-180" style="--i:5" x="7" y="97.0" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-240" style="--i:5" x="23" y="97.0" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-180" style="--i:6" x="7" y="92.8" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-240" style="--i:6" x="23" y="92.8" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-180" style="--i:7" x="7" y="88.6" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-240" style="--i:7" x="23" y="88.6" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-180" style="--i:8" x="7" y="84.4" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-240" style="--i:8" x="23" y="84.4" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-180" style="--i:9" x="7" y="80.2" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-240" style="--i:9" x="23" y="80.2" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-180" style="--i:10" x="7" y="76.0" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-240" style="--i:10" x="23" y="76.0" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-180" style="--i:11" x="7" y="71.8" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-240" style="--i:11" x="23" y="71.8" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-180" style="--i:12" x="7" y="67.6" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-240" style="--i:12" x="23" y="67.6" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-180" style="--i:13" x="7" y="63.4" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-240" style="--i:13" x="23" y="63.4" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-180" style="--i:14" x="7" y="59.2" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-240" style="--i:14" x="23" y="59.2" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-180" style="--i:15" x="7" y="55.0" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-240" style="--i:15" x="23" y="55.0" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-180" style="--i:16" x="7" y="50.8" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-240" style="--i:16" x="23" y="50.8" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-180" style="--i:17" x="7" y="46.6" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-240" style="--i:17" x="23" y="46.6" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-180" style="--i:18" x="7" y="42.4" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-240" style="--i:18" x="23" y="42.4" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-180" style="--i:19" x="7" y="38.2" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-240" style="--i:19" x="23" y="38.2" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-180" style="--i:20" x="7" y="34.0" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-240" style="--i:20" x="23" y="34.0" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-180" style="--i:21" x="7" y="29.8" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-240" style="--i:21" x="23" y="29.8" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-180" style="--i:22" x="7" y="25.6" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-240" style="--i:22" x="23" y="25.6" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-420" style="--i:1" x="7" y="21.4" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-420" style="--i:1" x="23" y="21.4" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-420" style="--i:2" x="7" y="17.2" width="14" height="3.3"/>
+                <rect class="pl-torre__and t-420" style="--i:2" x="23" y="17.2" width="14" height="3.3"/>
+              </svg>
+          </figure>
+        </div>
+        <div class="pl-pilha">
+          <div class="pl-tipo is-ativo" data-tipo="180">
+            <h3 class="pl-nome">Suíte Ipê</h3>
+            <p class="pl-pos">Do 2º ao 22º andar, face leste</p>
+          </div>
+          <div class="pl-tipo" data-tipo="240">
+            <h3 class="pl-nome">Suíte Jequitibá</h3>
+            <p class="pl-pos">Do 2º ao 22º andar, face norte</p>
+          </div>
+          <div class="pl-tipo" data-tipo="420">
+            <h3 class="pl-nome">Cobertura Dossel</h3>
+            <p class="pl-pos">23º e 24º andares, duplex</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pl-planta">
+        <div class="pl-planta__topo" data-reveal="fade">
+          <p class="pl-dica">Toque num ambiente para ver a área</p>
+          <div class="pl-pisos" role="group" aria-label="Andar da cobertura" hidden>
+            <button type="button" class="pl-piso" data-piso="0" aria-pressed="true">Inferior</button>
+            <button type="button" class="pl-piso" data-piso="1" aria-pressed="false">Superior</button>
+          </div>
+        </div>
+        <figure class="pl-desenho">
+          <svg class="pl-svg" viewBox="0 0 840 690" role="group" aria-label="Planta ilustrativa da suíte selecionada">
+            <g class="pl-plano is-ativo" data-plano="180" role="group" aria-label="Planta da Suíte Ipê, 376 m²">
+          <g class="pl-ambs">
+          <g class="pl-amb" data-amb="living" data-nome="Sala de estar e jantar" data-m2="75" data-ex="49.52" data-ey="55.65" tabindex="0" role="button" aria-pressed="false" aria-label="Sala de estar e jantar, 75 m²">
+            <polygon class="pl-amb__area" points="220,212 516,212 516,454 100,454 100,332 220,332"/>
+            <text class="pl-amb__n" x="416" y="384" aria-hidden="true">01</text>
+          </g>
+          <g class="pl-amb" data-amb="varanda" data-nome="Varanda" data-m2="40" data-ex="24.29" data-ey="73.04" tabindex="0" role="button" aria-pressed="false" aria-label="Varanda, 40 m²">
+            <polygon class="pl-amb__area" points="100,454 516,454 516,564 100,564"/>
+            <text class="pl-amb__n" x="204" y="504" aria-hidden="true">02</text>
+          </g>
+          <g class="pl-amb" data-amb="cozinha" data-nome="Copa" data-m2="26" data-ex="44.76" data-ey="22.61" tabindex="0" role="button" aria-pressed="false" aria-label="Copa, 26 m²">
+            <polygon class="pl-amb__area" points="200,68 400,68 400,212 200,212"/>
+            <text class="pl-amb__n" x="376" y="156" aria-hidden="true">03</text>
+          </g>
+          <g class="pl-amb" data-amb="master" data-nome="Quarto principal" data-m2="43" data-ex="74.76" data-ey="78.55" tabindex="0" role="button" aria-pressed="false" aria-label="Quarto principal, 43 m²">
+            <polygon class="pl-amb__area" points="516,344 740,344 740,564 516,564"/>
+            <text class="pl-amb__n" x="628" y="542" aria-hidden="true">04</text>
+          </g>
+          <g class="pl-amb" data-amb="suite2" data-nome="Quarto 2" data-m2="23" data-ex="71.90" data-ey="44.93" tabindex="0" role="button" aria-pressed="false" aria-label="Quarto 2, 23 m²">
+            <polygon class="pl-amb__area" points="560,202 740,202 740,344 560,344"/>
+            <text class="pl-amb__n" x="604" y="310" aria-hidden="true">05</text>
+          </g>
+          <g class="pl-amb" data-amb="suite3" data-nome="Quarto 3" data-m2="22" data-ex="71.90" data-ey="24.35" tabindex="0" role="button" aria-pressed="false" aria-label="Quarto 3, 22 m²">
+            <polygon class="pl-amb__area" points="560,68 740,68 740,202 560,202"/>
+            <text class="pl-amb__n" x="604" y="168" aria-hidden="true">06</text>
+          </g>
+          <g class="pl-amb" data-amb="office" data-nome="Quarto 4" data-m2="13" data-ex="21.43" data-ey="35.07" tabindex="0" role="button" aria-pressed="false" aria-label="Quarto 4, 13 m²">
+            <polygon class="pl-amb__area" points="100,212 220,212 220,332 100,332"/>
+            <text class="pl-amb__n" x="180" y="242" aria-hidden="true">07</text>
+          </g>
+          <g class="pl-amb" data-amb="lavabo" data-nome="Lavabo" data-m2="4" data-ex="58.33" data-ey="23.19" tabindex="0" role="button" aria-pressed="false" aria-label="Lavabo, 4 m²">
+            <polygon class="pl-amb__area" points="444,140 516,140 516,212 444,212"/>
+            <text class="pl-amb__n" x="490" y="160" aria-hidden="true">08</text>
+          </g>
+          <g class="pl-amb" data-amb="servico" data-nome="Rouparia" data-m2="13" data-ex="15.95" data-ey="19.13" tabindex="0" role="button" aria-pressed="false" aria-label="Rouparia, 13 m²">
+            <polygon class="pl-amb__area" points="100,68 200,68 200,212 100,212"/>
+            <text class="pl-amb__n" x="134" y="132" aria-hidden="true">09</text>
+          </g>
+          </g>
+          <g class="pl-moveis" aria-hidden="true"><rect x="140" y="352" width="128" height="36" rx="3.2"/><path d="M148.8 360.8L259.2 360.8"/><path d="M148.8 352L148.8 388"/><path d="M259.2 352L259.2 388"/><path d="M185.6 360.8L185.6 388"/><path d="M222.4 360.8L222.4 388"/><rect x="176" y="400" width="56" height="24" rx="2"/><rect x="284" y="370" width="32" height="32" rx="4"/><path d="M308.8 370L308.8 402"/><rect x="300" y="252" width="104" height="40" rx="2"/><rect x="308.5" y="230.4" width="17.6" height="17.6" rx="3.2"/><rect x="308.5" y="296" width="17.6" height="17.6" rx="3.2"/><rect x="343.2" y="230.4" width="17.6" height="17.6" rx="3.2"/><rect x="343.2" y="296" width="17.6" height="17.6" rx="3.2"/><rect x="377.9" y="230.4" width="17.6" height="17.6" rx="3.2"/><rect x="377.9" y="296" width="17.6" height="17.6" rx="3.2"/><rect x="278.4" y="263.2" width="17.6" height="17.6" rx="3.2"/><rect x="408" y="263.2" width="17.6" height="17.6" rx="3.2"/><rect x="490" y="292" width="18" height="104" rx="0.8"/><rect x="292" y="482" width="96" height="36" rx="2"/><rect x="299.2" y="460.4" width="17.6" height="17.6" rx="3.2"/><rect x="299.2" y="522" width="17.6" height="17.6" rx="3.2"/><rect x="331.2" y="460.4" width="17.6" height="17.6" rx="3.2"/><rect x="331.2" y="522" width="17.6" height="17.6" rx="3.2"/><rect x="363.2" y="460.4" width="17.6" height="17.6" rx="3.2"/><rect x="363.2" y="522" width="17.6" height="17.6" rx="3.2"/><rect x="478" y="462" width="30" height="60" rx="0.8"/><rect x="106" y="548" width="404" height="11.2" rx="1.2"/><circle cx="128.4" cy="553.6" r="3.6"/><circle cx="173.3" cy="553.6" r="3.6"/><circle cx="218.2" cy="553.6" r="3.6"/><circle cx="263.1" cy="553.6" r="3.6"/><circle cx="308" cy="553.6" r="3.6"/><circle cx="352.9" cy="553.6" r="3.6"/><circle cx="397.8" cy="553.6" r="3.6"/><circle cx="442.7" cy="553.6" r="3.6"/><circle cx="487.6" cy="553.6" r="3.6"/><rect x="206" y="74" width="188" height="24.8" rx="0.8"/><circle cx="317.2" cy="81.2" r="3.6"/><circle cx="330.8" cy="81.2" r="3.6"/><circle cx="317.2" cy="91.6" r="3.6"/><circle cx="330.8" cy="91.6" r="3.6"/><rect x="232" y="78" width="24" height="16.8" rx="2.4"/><rect x="248" y="138" width="96" height="34" rx="1.2"/><circle cx="264" cy="186" r="7.6"/><circle cx="296" cy="186" r="7.6"/><circle cx="328" cy="186" r="7.6"/><rect x="170" y="74" width="24" height="24" rx="1.6"/><rect x="170" y="100" width="24" height="24" rx="1.6"/><circle cx="182" cy="112" r="8"/><rect x="170" y="126" width="24" height="24" rx="1.6"/><circle cx="182" cy="138" r="8"/><rect x="106" y="230" width="24.8" height="68" rx="0.8"/><circle cx="146" cy="264" r="9.6"/><rect x="505.2" y="181.2" width="7.2" height="17.6" rx="1.2"/><ellipse cx="496.8" cy="190" rx="9.6" ry="6.8"/><rect x="452" y="146" width="22" height="18" rx="1.2"/><ellipse cx="463" cy="155" rx="5.8" ry="4.7"/><rect x="656" y="76" width="64" height="80" rx="2.4"/><rect x="660.8" y="80.8" width="24.8" height="16.8" rx="3.2"/><rect x="690.4" y="80.8" width="24.8" height="16.8" rx="3.2"/><path d="M656 109.6L720 109.6"/><rect x="636" y="76" width="16.8" height="15.2" rx="1.2"/><rect x="564" y="72" width="34" height="34" rx="0.8"/><path d="M564 72L598 106"/><circle cx="581" cy="89" r="2.4"/><rect x="604" y="72.8" width="24" height="16.8" rx="1.2"/><ellipse cx="616" cy="81.2" rx="5.4" ry="4.4"/><rect x="656" y="208" width="64" height="80" rx="2.4"/><rect x="660.8" y="212.8" width="24.8" height="16.8" rx="3.2"/><rect x="690.4" y="212.8" width="24.8" height="16.8" rx="3.2"/><path d="M656 241.6L720 241.6"/><rect x="636" y="208" width="16.8" height="15.2" rx="1.2"/><rect x="564" y="206" width="34" height="34" rx="0.8"/><path d="M564 206L598 240"/><circle cx="581" cy="223" r="2.4"/><rect x="604" y="206.8" width="24" height="16.8" rx="1.2"/><ellipse cx="616" cy="215.2" rx="5.4" ry="4.4"/><rect x="590" y="434" width="76" height="84" rx="2.4"/><rect x="594.8" y="438.8" width="30.8" height="16.8" rx="3.2"/><rect x="630.4" y="438.8" width="30.8" height="16.8" rx="3.2"/><path d="M590 469.3L666 469.3"/><rect x="570" y="434" width="16.8" height="16" rx="1.2"/><rect x="669.2" y="434" width="16.8" height="16" rx="1.2"/><rect x="702" y="522" width="30" height="30" rx="4"/><path d="M724.8 522L724.8 552"/><rect x="564" y="350" width="68" height="24" rx="0.8"/><rect x="608.8" y="380" width="23.2" height="42" rx="0.8"/><rect x="642" y="350" width="64" height="30" rx="3.2"/><rect x="646" y="354" width="56" height="22" rx="9"/><rect x="713.2" y="350" width="20.8" height="44" rx="0.8"/><rect x="663.2" y="418.4" width="17.6" height="7.2" rx="1.2"/><ellipse cx="672" cy="410" rx="6.8" ry="9.6"/></g>
+          
+          <g class="pl-paredes" aria-hidden="true">
+            <path class="pl-w pl-w--int" d="M516 66.9V82" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M400 66.9V213.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M200 66.9V168" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M560 66.9V158" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M632 66.9V135.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M516 118V455.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M558.9 134H596" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M624 134H633.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M444 138.9V170" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M398.9 140H400" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M444 140H517.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M560 190V294" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M444 198V213.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M200 200V213.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M632 200.9V269.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M558.9 202H741.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M220 210.9V288" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M98.9 212H276" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M372 212H400" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M444 212H517.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M558.9 268H596" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M624 268H633.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M220 320V333.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M560 326V345.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M98.9 332H221.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M636 342.9V429.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M514.9 344H520" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M554 344H741.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M514.9 428H524" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M560 428H700" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M730 428H741.1" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M740 65V92" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M100 65V92" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M97 68H132" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M164 68H432" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M476 68H743" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M100 164V232" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M740 184V224" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M100 312V348" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M740 324V364" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M740 412V452" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M100 438V457" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M516 451V468" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M97 454H116" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M500 454H519" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M740 548V567" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M516 548V567" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M513 564H548" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M716 564H743" pathLength="1"/>
+          </g>
+          <g class="pl-aberturas" aria-hidden="true">
+            <path class="pl-jan" d="M514.1 468V548M517.9 468V548M513 468H519M513 548H519M116 452.1H500M116 455.9H500M116 451V457M500 451V457M98.1 348V438M101.9 348V438M97 348H103M97 438H103M98.1 232V312M101.9 232V312M97 232H103M97 312H103M98.1 92V164M101.9 92V164M97 92H103M97 164H103M738.1 92V184M741.9 92V184M737 92H743M737 184H743M738.1 224V324M741.9 224V324M737 224H743M737 324H743M738.1 364V412M741.9 364V412M737 364H743M737 412H743M738.1 452V548M741.9 452V548M737 452H743M737 548H743M548 562.1H716M548 565.9H716M548 561V567M716 561V567"/>
+            <path class="pl-gc" d="M100 564H516M100 454V564"/>
+            <path class="pl-porta" d="M432 68L432 112A44 44 0 0 0 476 68" pathLength="1"/>
+            <path class="pl-porta" d="M516 82L552 82A36 36 0 0 1 516 118" pathLength="1"/>
+            <path class="pl-porta" d="M200 200L168 200A32 32 0 0 1 200 168" pathLength="1"/>
+            <path class="pl-porta" d="M132 68L132 100A32 32 0 0 0 164 68" pathLength="1"/>
+            <path class="pl-porta" d="M444 198L472 198A28 28 0 0 0 444 170" pathLength="1"/>
+            <path class="pl-porta" d="M220 320L188 320A32 32 0 0 1 220 288" pathLength="1"/>
+            <path class="pl-porta" d="M560 190L592 190A32 32 0 0 0 560 158" pathLength="1"/>
+            <path class="pl-porta" d="M624 134L624 106A28 28 0 0 0 596 134" pathLength="1"/>
+            <path class="pl-porta" d="M560 326L592 326A32 32 0 0 0 560 294" pathLength="1"/>
+            <path class="pl-porta" d="M624 268L624 240A28 28 0 0 0 596 268" pathLength="1"/>
+            <path class="pl-porta" d="M520 344L520 378A34 34 0 0 0 554 344" pathLength="1"/>
+            <path class="pl-porta" d="M700 428L700 398A30 30 0 0 1 730 428" pathLength="1"/>
+          </g>
+          
+          <g class="pl-bussola" aria-hidden="true">
+            <circle cx="784" cy="646" r="17"/>
+            <g transform="rotate(90 784 646)">
+              <path class="pl-bussola__agulha" d="M784 633L788.5 650L784 647L779.5 650Z"/>
+              <text class="pl-bussola__n" x="784" y="622" transform="rotate(-90 784 622)">N</text>
+            </g>
+          </g>
+        </g>
+          <g class="pl-plano" data-plano="240" role="group" aria-label="Planta da Suíte Jequitibá, 482 m²">
+          <g class="pl-ambs">
+          <g class="pl-amb" data-amb="living" data-nome="Sala de estar e jantar" data-m2="91" data-ex="41.43" data-ey="60.29" tabindex="0" role="button" aria-pressed="false" aria-label="Sala de estar e jantar, 91 m²">
+            <polygon class="pl-amb__area" points="48,196 416,196 416,472 48,472"/>
+            <text class="pl-amb__n" x="348" y="416" aria-hidden="true">01</text>
+          </g>
+          <g class="pl-amb" data-amb="varanda" data-nome="Varanda" data-m2="60" data-ex="43.33" data-ey="77.39" tabindex="0" role="button" aria-pressed="false" aria-label="Varanda, 60 m²">
+            <polygon class="pl-amb__area" points="48,472 416,472 416,544 792,544 792,600 48,600"/>
+            <text class="pl-amb__n" x="364" y="534" aria-hidden="true">02</text>
+          </g>
+          <g class="pl-amb" data-amb="cozinha" data-nome="Copa" data-m2="28" data-ex="37.62" data-ey="23.77" tabindex="0" role="button" aria-pressed="false" aria-label="Copa, 28 m²">
+            <polygon class="pl-amb__area" points="148,32 344,32 344,196 148,196"/>
+            <text class="pl-amb__n" x="316" y="164" aria-hidden="true">03</text>
+          </g>
+          <g class="pl-amb" data-amb="master" data-nome="Quarto principal" data-m2="54" data-ex="81.90" data-ey="74.49" tabindex="0" role="button" aria-pressed="false" aria-label="Quarto principal, 54 m²">
+            <polygon class="pl-amb__area" points="416,392 792,392 792,544 416,544"/>
+            <text class="pl-amb__n" x="688" y="514" aria-hidden="true">04</text>
+          </g>
+          <g class="pl-amb" data-amb="suite2" data-nome="Quarto 2" data-m2="24" data-ex="89.52" data-ey="52.17" tabindex="0" role="button" aria-pressed="false" aria-label="Quarto 2, 24 m²">
+            <polygon class="pl-amb__area" points="632,230 792,230 792,392 632,392"/>
+            <text class="pl-amb__n" x="752" y="360" aria-hidden="true">05</text>
+          </g>
+          <g class="pl-amb" data-amb="suite3" data-nome="Quarto 3" data-m2="23" data-ex="83.10" data-ey="20.58" tabindex="0" role="button" aria-pressed="false" aria-label="Quarto 3, 23 m²">
+            <polygon class="pl-amb__area" points="628,32 792,32 792,182 628,182"/>
+            <text class="pl-amb__n" x="698" y="142" aria-hidden="true">06</text>
+          </g>
+          <g class="pl-amb" data-amb="suite4" data-nome="Quarto 4" data-m2="21" data-ex="59.05" data-ey="10.43" tabindex="0" role="button" aria-pressed="false" aria-label="Quarto 4, 21 m²">
+            <polygon class="pl-amb__area" points="460,32 628,32 628,182 460,182"/>
+            <text class="pl-amb__n" x="496" y="72" aria-hidden="true">07</text>
+          </g>
+          <g class="pl-amb" data-amb="intima" data-nome="Quarto 5" data-m2="20" data-ex="54.76" data-ey="52.46" tabindex="0" role="button" aria-pressed="false" aria-label="Quarto 5, 20 m²">
+            <polygon class="pl-amb__area" points="416,230 552,230 552,392 416,392"/>
+            <text class="pl-amb__n" x="460" y="362" aria-hidden="true">08</text>
+          </g>
+          <g class="pl-amb" data-amb="lavabo" data-nome="Lavabo" data-m2="6" data-ex="52.14" data-ey="23.48" tabindex="0" role="button" aria-pressed="false" aria-label="Lavabo, 6 m²">
+            <polygon class="pl-amb__area" points="416,32 460,32 460,182 416,182"/>
+            <text class="pl-amb__n" x="438" y="162" aria-hidden="true">09</text>
+          </g>
+          <g class="pl-amb" data-amb="servico" data-nome="Rouparia" data-m2="14" data-ex="9.76" data-ey="14.49" tabindex="0" role="button" aria-pressed="false" aria-label="Rouparia, 14 m²">
+            <polygon class="pl-amb__area" points="48,32 148,32 148,196 48,196"/>
+            <text class="pl-amb__n" x="82" y="100" aria-hidden="true">10</text>
+          </g>
+          </g>
+          <g class="pl-moveis" aria-hidden="true"><rect x="88" y="352" width="136" height="38" rx="3.2"/><path d="M96.8 360.8L215.2 360.8"/><path d="M96.8 352L96.8 390"/><path d="M215.2 352L215.2 390"/><path d="M136.3 360.8L136.3 390"/><path d="M175.7 360.8L175.7 390"/><rect x="124" y="406" width="64" height="28" rx="2"/><rect x="244" y="374" width="32" height="32" rx="4"/><path d="M268.8 374L268.8 406"/><rect x="168" y="242" width="128" height="42" rx="2"/><rect x="175.2" y="220.4" width="17.6" height="17.6" rx="3.2"/><rect x="175.2" y="288" width="17.6" height="17.6" rx="3.2"/><rect x="207.2" y="220.4" width="17.6" height="17.6" rx="3.2"/><rect x="207.2" y="288" width="17.6" height="17.6" rx="3.2"/><rect x="239.2" y="220.4" width="17.6" height="17.6" rx="3.2"/><rect x="239.2" y="288" width="17.6" height="17.6" rx="3.2"/><rect x="271.2" y="220.4" width="17.6" height="17.6" rx="3.2"/><rect x="271.2" y="288" width="17.6" height="17.6" rx="3.2"/><rect x="146.4" y="254.2" width="17.6" height="17.6" rx="3.2"/><rect x="300" y="254.2" width="17.6" height="17.6" rx="3.2"/><rect x="192" y="510" width="104" height="38" rx="2"/><rect x="200.5" y="488.4" width="17.6" height="17.6" rx="3.2"/><rect x="200.5" y="552" width="17.6" height="17.6" rx="3.2"/><rect x="235.2" y="488.4" width="17.6" height="17.6" rx="3.2"/><rect x="235.2" y="552" width="17.6" height="17.6" rx="3.2"/><rect x="269.9" y="488.4" width="17.6" height="17.6" rx="3.2"/><rect x="269.9" y="552" width="17.6" height="17.6" rx="3.2"/><rect x="54" y="482" width="28.8" height="68" rx="0.8"/><rect x="54" y="586" width="732" height="11.2" rx="1.2"/><circle cx="80.1" cy="591.6" r="3.6"/><circle cx="132.4" cy="591.6" r="3.6"/><circle cx="184.7" cy="591.6" r="3.6"/><circle cx="237" cy="591.6" r="3.6"/><circle cx="289.3" cy="591.6" r="3.6"/><circle cx="341.6" cy="591.6" r="3.6"/><circle cx="393.9" cy="591.6" r="3.6"/><circle cx="446.1" cy="591.6" r="3.6"/><circle cx="498.4" cy="591.6" r="3.6"/><circle cx="550.7" cy="591.6" r="3.6"/><circle cx="603" cy="591.6" r="3.6"/><circle cx="655.3" cy="591.6" r="3.6"/><circle cx="707.6" cy="591.6" r="3.6"/><circle cx="759.9" cy="591.6" r="3.6"/><rect x="456" y="552" width="28.8" height="28.8" rx="4"/><path d="M456 573.6L484.8 573.6"/><rect x="494" y="552" width="28.8" height="28.8" rx="4"/><path d="M494 573.6L522.8 573.6"/><rect x="154" y="38" width="184" height="24.8" rx="0.8"/><circle cx="269.2" cy="45.2" r="3.6"/><circle cx="282.8" cy="45.2" r="3.6"/><circle cx="269.2" cy="55.6" r="3.6"/><circle cx="282.8" cy="55.6" r="3.6"/><rect x="184" y="42" width="24" height="16.8" rx="2.4"/><rect x="192" y="102" width="104" height="36" rx="1.2"/><rect x="118" y="70" width="24" height="24" rx="1.6"/><rect x="118" y="96" width="24" height="24" rx="1.6"/><circle cx="130" cy="108" r="8"/><rect x="118" y="122" width="24" height="24" rx="1.6"/><circle cx="130" cy="134" r="8"/><rect x="429.2" y="42.4" width="17.6" height="7.2" rx="1.2"/><ellipse cx="438" cy="58" rx="6.8" ry="9.6"/><rect x="424" y="118" width="28" height="18" rx="1.2"/><ellipse cx="438" cy="127" rx="5.8" ry="4.7"/><rect x="542" y="66" width="80" height="64" rx="2.4"/><rect x="600.4" y="70.8" width="16.8" height="24.8" rx="3.2"/><rect x="600.4" y="100.4" width="16.8" height="24.8" rx="3.2"/><path d="M588.4 66L588.4 130"/><rect x="464" y="144" width="34" height="34" rx="0.8"/><path d="M464 144L498 178"/><circle cx="481" cy="161" r="2.4"/><rect x="504" y="160" width="24" height="16.8" rx="1.2"/><ellipse cx="516" cy="168.4" rx="5.4" ry="4.4"/><rect x="634" y="50" width="80" height="64" rx="2.4"/><rect x="638.8" y="54.8" width="16.8" height="24.8" rx="3.2"/><rect x="638.8" y="84.4" width="16.8" height="24.8" rx="3.2"/><path d="M667.6 50L667.6 114"/><rect x="754" y="144" width="34" height="34" rx="0.8"/><path d="M754 144L788 178"/><circle cx="771" cy="161" r="2.4"/><rect x="726" y="160" width="24" height="16.8" rx="1.2"/><ellipse cx="738" cy="168.4" rx="5.4" ry="4.4"/><rect x="700" y="236" width="64" height="80" rx="2.4"/><rect x="704.8" y="240.8" width="24.8" height="16.8" rx="3.2"/><rect x="734.4" y="240.8" width="24.8" height="16.8" rx="3.2"/><path d="M700 269.6L764 269.6"/><rect x="636" y="354" width="34" height="34" rx="0.8"/><path d="M636 354L670 388"/><circle cx="653" cy="371" r="2.4"/><rect x="680" y="370" width="24" height="16.8" rx="1.2"/><ellipse cx="692" cy="378.4" rx="5.4" ry="4.4"/><rect x="516" y="256" width="34" height="96" rx="3.2"/><path d="M541.2 264.8L541.2 343.2"/><path d="M516 264.8L550 264.8"/><path d="M516 343.2L550 343.2"/><path d="M516 304L541.2 304"/><rect x="472" y="290" width="28" height="28" rx="14"/><rect x="648" y="398" width="76" height="84" rx="2.4"/><rect x="652.8" y="402.8" width="30.8" height="16.8" rx="3.2"/><rect x="688.4" y="402.8" width="30.8" height="16.8" rx="3.2"/><path d="M648 433.3L724 433.3"/><rect x="628" y="398" width="16.8" height="16" rx="1.2"/><rect x="727.2" y="398" width="16.8" height="16" rx="1.2"/><rect x="752" y="494" width="30" height="30" rx="4"/><path d="M774.8 494L774.8 524"/><rect x="518" y="398" width="22" height="64" rx="0.8"/><rect x="518" y="474" width="22" height="64" rx="0.8"/><rect x="422" y="398" width="38" height="38" rx="0.8"/><path d="M422 398L460 436"/><circle cx="441" cy="417" r="2.4"/><rect x="422" y="444" width="22" height="52" rx="0.8"/><rect x="422" y="506" width="84" height="32" rx="3.2"/><rect x="426" y="510" width="76" height="24" rx="9.6"/></g>
+          
+          <g class="pl-paredes" aria-hidden="true">
+            <path class="pl-w pl-w--int" d="M416 30.9V80" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M344 30.9V197.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M148 30.9V152" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M628 30.9V183.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M460 30.9V183.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M416 108V248" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M536 110.9V124" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M720 110.9V124" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M458.9 112H537.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M718.9 112H793.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M536 152V183.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M720 152V183.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M414.9 182H552" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M584 182H640" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M672 182H793.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M148 184V197.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M46.9 196H204" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M240 196H344" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M416 196H417.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M632 228.9V244" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M552 228.9V393.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M414.9 230H436" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M532 230H553.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M630.9 230H793.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M632 276V393.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M712 322.9V393.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M630.9 324H648" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M676 324H713.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M416 376V473.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M512 390.9V404" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M584 390.9V404" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M414.9 392H592" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M626 392H793.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M512 434V545.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M584 448V488" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M510.9 468H585.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M584 532V545.1" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M792 29V48" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M48 29V56" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M45 32H80" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M112 32H356" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M400 32H548" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M616 32H644" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M712 32H795" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M792 104V190" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M48 136V248" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M792 222V248" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M792 376V408" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M48 448V475" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M416 469V484" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M45 472H64" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M400 472H419" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M792 528V547" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M416 532V547" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M413 544H600" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M776 544H795" pathLength="1"/>
+          </g>
+          <g class="pl-aberturas" aria-hidden="true">
+            <path class="pl-jan" d="M64 470.1H400M64 473.9H400M64 469V475M400 469V475M46.1 248V448M49.9 248V448M45 248H51M45 448H51M46.1 56V136M49.9 56V136M45 56H51M45 136H51M548 30.1H616M548 33.9H616M548 29V35M616 29V35M644 30.1H712M644 33.9H712M644 29V35M712 29V35M790.1 48V104M793.9 48V104M789 48H795M789 104H795M790.1 190V222M793.9 190V222M789 190H795M789 222H795M790.1 248V376M793.9 248V376M789 248H795M789 376H795M790.1 408V528M793.9 408V528M789 408H795M789 528H795M600 542.1H776M600 545.9H776M600 541V547M776 541V547M414.1 484V532M417.9 484V532M413 484H419M413 532H419"/>
+            <path class="pl-gc" d="M792 544V600M48 600H792M48 472V600"/>
+            <path class="pl-porta" d="M356 32L356 76A44 44 0 0 0 400 32" pathLength="1"/>
+            <path class="pl-porta" d="M204 196L204 160A36 36 0 0 1 240 196" pathLength="1"/>
+            <path class="pl-porta" d="M148 184L116 184A32 32 0 0 1 148 152" pathLength="1"/>
+            <path class="pl-porta" d="M80 32L80 64A32 32 0 0 0 112 32" pathLength="1"/>
+            <path class="pl-porta" d="M416 80L444 80A28 28 0 0 1 416 108" pathLength="1"/>
+            <path class="pl-porta" d="M584 182L584 150A32 32 0 0 0 552 182" pathLength="1"/>
+            <path class="pl-porta" d="M536 124L508 124A28 28 0 0 0 536 152" pathLength="1"/>
+            <path class="pl-porta" d="M640 182L640 150A32 32 0 0 1 672 182" pathLength="1"/>
+            <path class="pl-porta" d="M720 124L748 124A28 28 0 0 1 720 152" pathLength="1"/>
+            <path class="pl-porta" d="M632 244L664 244A32 32 0 0 1 632 276" pathLength="1"/>
+            <path class="pl-porta" d="M648 324L648 352A28 28 0 0 0 676 324" pathLength="1"/>
+            <path class="pl-porta" d="M626 392L626 426A34 34 0 0 1 592 392" pathLength="1"/>
+            <path class="pl-porta" d="M512 404L482 404A30 30 0 0 0 512 434" pathLength="1"/>
+          </g>
+          
+          <g class="pl-bussola" aria-hidden="true">
+            <circle cx="784" cy="646" r="17"/>
+            <g transform="rotate(180 784 646)">
+              <path class="pl-bussola__agulha" d="M784 633L788.5 650L784 647L779.5 650Z"/>
+              <text class="pl-bussola__n" x="784" y="622" transform="rotate(-180 784 622)">N</text>
+            </g>
+          </g>
+        </g>
+          <g class="pl-plano" data-plano="420i" role="group" aria-label="Planta da Cobertura Dossel, 620 m², andar inferior">
+          <g class="pl-ambs">
+          <g class="pl-amb" data-amb="living" data-nome="Sala com pé-direito duplo" data-m2="94" data-ex="41.90" data-ey="62.03" tabindex="0" role="button" aria-pressed="false" aria-label="Sala com pé-direito duplo, 94 m²">
+            <polygon class="pl-amb__area" points="48,196 416,196 416,472 48,472"/>
+            <text class="pl-amb__n" x="352" y="428" aria-hidden="true">01</text>
+          </g>
+          <g class="pl-amb" data-amb="jantar" data-nome="Jantar para 12" data-m2="52" data-ex="88.57" data-ey="74.20" tabindex="0" role="button" aria-pressed="false" aria-label="Jantar para 12, 52 m²">
+            <polygon class="pl-amb__area" points="416,392 792,392 792,544 416,544"/>
+            <text class="pl-amb__n" x="744" y="512" aria-hidden="true">02</text>
+          </g>
+          <g class="pl-amb" data-amb="varanda" data-nome="Varanda" data-m2="62" data-ex="43.33" data-ey="77.39" tabindex="0" role="button" aria-pressed="false" aria-label="Varanda, 62 m²">
+            <polygon class="pl-amb__area" points="48,472 416,472 416,544 792,544 792,600 48,600"/>
+            <text class="pl-amb__n" x="364" y="534" aria-hidden="true">03</text>
+          </g>
+          <g class="pl-amb" data-amb="cozinha" data-nome="Cozinha" data-m2="30" data-ex="37.62" data-ey="23.77" tabindex="0" role="button" aria-pressed="false" aria-label="Cozinha, 30 m²">
+            <polygon class="pl-amb__area" points="148,32 344,32 344,196 148,196"/>
+            <text class="pl-amb__n" x="316" y="164" aria-hidden="true">04</text>
+          </g>
+          <g class="pl-amb" data-amb="escada" data-nome="Hall da escada" data-m2="21" data-ex="54.05" data-ey="53.04" tabindex="0" role="button" aria-pressed="false" aria-label="Hall da escada, 21 m²">
+            <polygon class="pl-amb__area" points="416,230 552,230 552,392 416,392"/>
+            <text class="pl-amb__n" x="454" y="366" aria-hidden="true">05</text>
+          </g>
+          <g class="pl-amb" data-amb="suite2" data-nome="Quarto 2" data-m2="24" data-ex="89.52" data-ey="52.17" tabindex="0" role="button" aria-pressed="false" aria-label="Quarto 2, 24 m²">
+            <polygon class="pl-amb__area" points="632,230 792,230 792,392 632,392"/>
+            <text class="pl-amb__n" x="752" y="360" aria-hidden="true">06</text>
+          </g>
+          <g class="pl-amb" data-amb="suite3" data-nome="Quarto 3" data-m2="22" data-ex="83.10" data-ey="20.58" tabindex="0" role="button" aria-pressed="false" aria-label="Quarto 3, 22 m²">
+            <polygon class="pl-amb__area" points="628,32 792,32 792,182 628,182"/>
+            <text class="pl-amb__n" x="698" y="142" aria-hidden="true">07</text>
+          </g>
+          <g class="pl-amb" data-amb="suite4" data-nome="Quarto 4" data-m2="24" data-ex="59.05" data-ey="10.43" tabindex="0" role="button" aria-pressed="false" aria-label="Quarto 4, 24 m²">
+            <polygon class="pl-amb__area" points="460,32 628,32 628,182 460,182"/>
+            <text class="pl-amb__n" x="496" y="72" aria-hidden="true">08</text>
+          </g>
+          <g class="pl-amb" data-amb="lavabo" data-nome="Lavabo" data-m2="6" data-ex="52.14" data-ey="23.48" tabindex="0" role="button" aria-pressed="false" aria-label="Lavabo, 6 m²">
+            <polygon class="pl-amb__area" points="416,32 460,32 460,182 416,182"/>
+            <text class="pl-amb__n" x="438" y="162" aria-hidden="true">09</text>
+          </g>
+          <g class="pl-amb" data-amb="servico" data-nome="Rouparia" data-m2="15" data-ex="9.76" data-ey="14.49" tabindex="0" role="button" aria-pressed="false" aria-label="Rouparia, 15 m²">
+            <polygon class="pl-amb__area" points="48,32 148,32 148,196 48,196"/>
+            <text class="pl-amb__n" x="82" y="100" aria-hidden="true">10</text>
+          </g>
+          </g>
+          <g class="pl-moveis" aria-hidden="true"><rect x="84" y="256" width="136" height="38" rx="3.2"/><path d="M92.8 264.8L211.2 264.8"/><path d="M92.8 256L92.8 294"/><path d="M211.2 256L211.2 294"/><path d="M132.3 264.8L132.3 294"/><path d="M171.7 264.8L171.7 294"/><rect x="84" y="372" width="136" height="38" rx="3.2"/><path d="M92.8 401.2L211.2 401.2"/><path d="M92.8 372L92.8 410"/><path d="M211.2 372L211.2 410"/><path d="M132.3 372L132.3 401.2"/><path d="M171.7 372L171.7 401.2"/><rect x="116" y="310" width="72" height="40" rx="2"/><rect x="240" y="296" width="32" height="32" rx="4"/><path d="M264.8 296L264.8 328"/><rect x="240" y="342" width="32" height="32" rx="4"/><path d="M264.8 342L264.8 374"/><rect x="552" y="448" width="144" height="44" rx="2"/><rect x="557.6" y="426.4" width="17.6" height="17.6" rx="3.2"/><rect x="557.6" y="496" width="17.6" height="17.6" rx="3.2"/><rect x="586.4" y="426.4" width="17.6" height="17.6" rx="3.2"/><rect x="586.4" y="496" width="17.6" height="17.6" rx="3.2"/><rect x="615.2" y="426.4" width="17.6" height="17.6" rx="3.2"/><rect x="615.2" y="496" width="17.6" height="17.6" rx="3.2"/><rect x="644" y="426.4" width="17.6" height="17.6" rx="3.2"/><rect x="644" y="496" width="17.6" height="17.6" rx="3.2"/><rect x="672.8" y="426.4" width="17.6" height="17.6" rx="3.2"/><rect x="672.8" y="496" width="17.6" height="17.6" rx="3.2"/><rect x="530.4" y="461.2" width="17.6" height="17.6" rx="3.2"/><rect x="700" y="461.2" width="17.6" height="17.6" rx="3.2"/><rect x="88" y="496" width="28" height="76" rx="3.2"/><path d="M88 518.8L116 518.8"/><rect x="128" y="496" width="28" height="76" rx="3.2"/><path d="M128 518.8L156 518.8"/><rect x="176" y="518" width="24" height="24" rx="12"/><rect x="54" y="586" width="732" height="11.2" rx="1.2"/><circle cx="80.1" cy="591.6" r="3.6"/><circle cx="132.4" cy="591.6" r="3.6"/><circle cx="184.7" cy="591.6" r="3.6"/><circle cx="237" cy="591.6" r="3.6"/><circle cx="289.3" cy="591.6" r="3.6"/><circle cx="341.6" cy="591.6" r="3.6"/><circle cx="393.9" cy="591.6" r="3.6"/><circle cx="446.1" cy="591.6" r="3.6"/><circle cx="498.4" cy="591.6" r="3.6"/><circle cx="550.7" cy="591.6" r="3.6"/><circle cx="603" cy="591.6" r="3.6"/><circle cx="655.3" cy="591.6" r="3.6"/><circle cx="707.6" cy="591.6" r="3.6"/><circle cx="759.9" cy="591.6" r="3.6"/><rect x="154" y="38" width="184" height="24.8" rx="0.8"/><circle cx="269.2" cy="45.2" r="3.6"/><circle cx="282.8" cy="45.2" r="3.6"/><circle cx="269.2" cy="55.6" r="3.6"/><circle cx="282.8" cy="55.6" r="3.6"/><rect x="184" y="42" width="24" height="16.8" rx="2.4"/><rect x="192" y="102" width="104" height="36" rx="1.2"/><rect x="118" y="70" width="24" height="24" rx="1.6"/><rect x="118" y="96" width="24" height="24" rx="1.6"/><circle cx="130" cy="108" r="8"/><rect x="118" y="122" width="24" height="24" rx="1.6"/><circle cx="130" cy="134" r="8"/><rect x="429.2" y="42.4" width="17.6" height="7.2" rx="1.2"/><ellipse cx="438" cy="58" rx="6.8" ry="9.6"/><rect x="424" y="118" width="28" height="18" rx="1.2"/><ellipse cx="438" cy="127" rx="5.8" ry="4.7"/><rect x="542" y="66" width="80" height="64" rx="2.4"/><rect x="600.4" y="70.8" width="16.8" height="24.8" rx="3.2"/><rect x="600.4" y="100.4" width="16.8" height="24.8" rx="3.2"/><path d="M588.4 66L588.4 130"/><rect x="464" y="144" width="34" height="34" rx="0.8"/><path d="M464 144L498 178"/><circle cx="481" cy="161" r="2.4"/><rect x="504" y="160" width="24" height="16.8" rx="1.2"/><ellipse cx="516" cy="168.4" rx="5.4" ry="4.4"/><rect x="634" y="50" width="80" height="64" rx="2.4"/><rect x="638.8" y="54.8" width="16.8" height="24.8" rx="3.2"/><rect x="638.8" y="84.4" width="16.8" height="24.8" rx="3.2"/><path d="M667.6 50L667.6 114"/><rect x="754" y="144" width="34" height="34" rx="0.8"/><path d="M754 144L788 178"/><circle cx="771" cy="161" r="2.4"/><rect x="726" y="160" width="24" height="16.8" rx="1.2"/><ellipse cx="738" cy="168.4" rx="5.4" ry="4.4"/><rect x="700" y="236" width="64" height="80" rx="2.4"/><rect x="704.8" y="240.8" width="24.8" height="16.8" rx="3.2"/><rect x="734.4" y="240.8" width="24.8" height="16.8" rx="3.2"/><path d="M700 269.6L764 269.6"/><rect x="636" y="354" width="34" height="34" rx="0.8"/><path d="M636 354L670 388"/><circle cx="653" cy="371" r="2.4"/><rect x="680" y="370" width="24" height="16.8" rx="1.2"/><ellipse cx="692" cy="378.4" rx="5.4" ry="4.4"/><rect class="pl-esc" x="492" y="240" width="54" height="144"/><path class="pl-esc" d="M492 251.1H546"/><path class="pl-esc" d="M492 262.2H546"/><path class="pl-esc" d="M492 273.2H546"/><path class="pl-esc" d="M492 284.3H546"/><path class="pl-esc" d="M492 295.4H546"/><path class="pl-esc" d="M492 306.5H546"/><path class="pl-esc" d="M492 317.5H546"/><path class="pl-esc" d="M492 328.6H546"/><path class="pl-esc" d="M492 339.7H546"/><path class="pl-esc" d="M492 350.8H546"/><path class="pl-esc" d="M492 361.8H546"/><path class="pl-esc" d="M492 372.9H546"/><path class="pl-esc pl-esc--seta" d="M519 376V254M512.6 262.8L519 254L525.4 262.8"/><circle cx="519" cy="376" r="2.4"/></g>
+          
+          <g class="pl-paredes" aria-hidden="true">
+            <path class="pl-w pl-w--int" d="M416 30.9V80" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M344 30.9V197.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M148 30.9V152" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M628 30.9V183.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M460 30.9V183.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M416 108V248" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M536 110.9V124" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M720 110.9V124" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M458.9 112H537.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M718.9 112H793.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M536 152V183.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M720 152V183.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M414.9 182H552" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M584 182H640" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M672 182H793.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M148 184V197.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M46.9 196H204" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M240 196H344" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M416 196H417.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M552 228.9V393.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M632 228.9V244" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M414.9 230H436" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M532 230H553.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M630.9 230H793.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M632 276V393.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M712 322.9V393.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M630.9 324H648" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M676 324H713.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M416 376V400" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M414.9 392H552" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M632 392H793.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M416 464V473.1" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M792 29V48" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M48 29V56" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M45 32H80" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M112 32H356" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M400 32H548" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M616 32H644" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M712 32H795" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M792 104V190" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M48 136V248" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M792 222V248" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M792 376V408" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M48 448V475" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M416 469V480" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M45 472H64" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M400 472H419" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M792 528V547" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M416 536V547" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M413 544H432" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M776 544H795" pathLength="1"/>
+          </g>
+          <g class="pl-aberturas" aria-hidden="true">
+            <path class="pl-jan" d="M64 470.1H400M64 473.9H400M64 469V475M400 469V475M46.1 248V448M49.9 248V448M45 248H51M45 448H51M46.1 56V136M49.9 56V136M45 56H51M45 136H51M548 30.1H616M548 33.9H616M548 29V35M616 29V35M644 30.1H712M644 33.9H712M644 29V35M712 29V35M790.1 48V104M793.9 48V104M789 48H795M789 104H795M790.1 190V222M793.9 190V222M789 190H795M789 222H795M790.1 248V376M793.9 248V376M789 248H795M789 376H795M790.1 408V528M793.9 408V528M789 408H795M789 528H795M432 542.1H776M432 545.9H776M432 541V547M776 541V547M414.1 480V536M417.9 480V536M413 480H419M413 536H419"/>
+            <path class="pl-gc" d="M792 544V600M48 600H792M48 472V600"/>
+            <path class="pl-porta" d="M356 32L356 76A44 44 0 0 0 400 32" pathLength="1"/>
+            <path class="pl-porta" d="M204 196L204 160A36 36 0 0 1 240 196" pathLength="1"/>
+            <path class="pl-porta" d="M148 184L116 184A32 32 0 0 1 148 152" pathLength="1"/>
+            <path class="pl-porta" d="M80 32L80 64A32 32 0 0 0 112 32" pathLength="1"/>
+            <path class="pl-porta" d="M416 80L444 80A28 28 0 0 1 416 108" pathLength="1"/>
+            <path class="pl-porta" d="M584 182L584 150A32 32 0 0 0 552 182" pathLength="1"/>
+            <path class="pl-porta" d="M536 124L508 124A28 28 0 0 0 536 152" pathLength="1"/>
+            <path class="pl-porta" d="M640 182L640 150A32 32 0 0 1 672 182" pathLength="1"/>
+            <path class="pl-porta" d="M720 124L748 124A28 28 0 0 1 720 152" pathLength="1"/>
+            <path class="pl-porta" d="M632 244L664 244A32 32 0 0 1 632 276" pathLength="1"/>
+            <path class="pl-porta" d="M648 324L648 352A28 28 0 0 0 676 324" pathLength="1"/>
+          </g>
+          <g class="pl-textos" aria-hidden="true"><text class="pl-legenda" x="208" y="222">Pé-direito duplo</text></g>
+          <g class="pl-bussola" aria-hidden="true">
+            <circle cx="784" cy="646" r="17"/>
+            <g transform="rotate(180 784 646)">
+              <path class="pl-bussola__agulha" d="M784 633L788.5 650L784 647L779.5 650Z"/>
+              <text class="pl-bussola__n" x="784" y="622" transform="rotate(-180 784 622)">N</text>
+            </g>
+          </g>
+        </g>
+          <g class="pl-plano" data-plano="420s" role="group" aria-label="Planta da Cobertura Dossel, 620 m², andar superior">
+          <g class="pl-ambs">
+          <g class="pl-amb" data-amb="terraco" data-nome="Terraço com piscina" data-m2="177" data-ex="43.33" data-ey="77.10" tabindex="0" role="button" aria-pressed="false" aria-label="Terraço com piscina, 177 m²">
+            <polygon class="pl-amb__area" points="552,32 792,32 792,600 48,600 48,472 416,472 416,392 552,392"/>
+            <text class="pl-amb__n" x="364" y="532" aria-hidden="true">01</text>
+          </g>
+          <g class="pl-amb" data-amb="master" data-nome="Quarto principal" data-m2="74" data-ex="60.24" data-ey="20.58" tabindex="0" role="button" aria-pressed="false" aria-label="Quarto principal, 74 m²">
+            <polygon class="pl-amb__area" points="48,32 552,32 552,196 48,196"/>
+            <text class="pl-amb__n" x="506" y="142" aria-hidden="true">02</text>
+          </g>
+          <g class="pl-amb" data-amb="mezanino" data-nome="Mezanino e sala de cinema" data-m2="21" data-ex="54.05" data-ey="53.04" tabindex="0" role="button" aria-pressed="false" aria-label="Mezanino e sala de cinema, 21 m²">
+            <polygon class="pl-amb__area" points="416,196 552,196 552,392 416,392"/>
+            <text class="pl-amb__n" x="454" y="366" aria-hidden="true">03</text>
+          </g>
+          </g>
+          <g class="pl-moveis" aria-hidden="true"><rect x="384" y="108" width="76" height="84" rx="2.4"/><rect x="388.8" y="170.4" width="30.8" height="16.8" rx="3.2"/><rect x="424.4" y="170.4" width="30.8" height="16.8" rx="3.2"/><path d="M384 156.7L460 156.7"/><rect x="364" y="174" width="16.8" height="16" rx="1.2"/><rect x="463.2" y="174" width="16.8" height="16" rx="1.2"/><rect x="508" y="54" width="30" height="30" rx="4"/><path d="M530.8 54L530.8 84"/><rect x="190" y="38" width="108" height="24" rx="0.8"/><rect x="190" y="166" width="108" height="24" rx="0.8"/><rect x="224" y="100" width="44" height="28" rx="1.2"/><rect x="54" y="38" width="40" height="40" rx="0.8"/><path d="M54 38L94 78"/><circle cx="74" cy="58" r="2.4"/><rect x="54" y="130" width="36" height="60" rx="3.2"/><rect x="58" y="134" width="28" height="52" rx="10.8"/><rect x="158" y="38" width="20" height="64" rx="0.8"/><rect x="434" y="232" width="30" height="30" rx="4"/><path d="M434 239.2L464 239.2"/><rect class="pl-esc" x="492" y="240" width="54" height="144"/><path class="pl-esc" d="M492 251.1H546"/><path class="pl-esc" d="M492 262.2H546"/><path class="pl-esc" d="M492 273.2H546"/><path class="pl-esc" d="M492 284.3H546"/><path class="pl-esc" d="M492 295.4H546"/><path class="pl-esc" d="M492 306.5H546"/><path class="pl-esc" d="M492 317.5H546"/><path class="pl-esc" d="M492 328.6H546"/><path class="pl-esc" d="M492 339.7H546"/><path class="pl-esc" d="M492 350.8H546"/><path class="pl-esc" d="M492 361.8H546"/><path class="pl-esc" d="M492 372.9H546"/><path class="pl-esc pl-esc--seta" d="M519 248V370M512.6 361.2L519 370L525.4 361.2"/><circle cx="519" cy="248" r="2.4"/><rect class="pl-agua" x="608" y="72" width="144" height="336" rx="2.4"/><rect x="614" y="78" width="132" height="324" rx="1.6"/><path class="pl-agua-onda" d="M639.7 139.2Q649.8 136 659.8 139.2Q669.9 142.4 680 139.2Q690.1 136 700.2 139.2Q710.2 142.4 720.3 139.2"/><path class="pl-agua-onda" d="M639.7 206.4Q649.8 203.2 659.8 206.4Q669.9 209.6 680 206.4Q690.1 203.2 700.2 206.4Q710.2 209.6 720.3 206.4"/><path class="pl-agua-onda" d="M639.7 273.6Q649.8 270.4 659.8 273.6Q669.9 276.8 680 273.6Q690.1 270.4 700.2 273.6Q710.2 276.8 720.3 273.6"/><path class="pl-agua-onda" d="M639.7 340.8Q649.8 337.6 659.8 340.8Q669.9 344 680 340.8Q690.1 337.6 700.2 340.8Q710.2 344 720.3 340.8"/><rect x="566" y="96" width="28" height="76" rx="3.2"/><path d="M566 118.8L594 118.8"/><rect x="566" y="192" width="28" height="76" rx="3.2"/><path d="M566 214.8L594 214.8"/><rect x="168" y="514" width="128" height="40" rx="2"/><rect x="175.2" y="492.4" width="17.6" height="17.6" rx="3.2"/><rect x="175.2" y="558" width="17.6" height="17.6" rx="3.2"/><rect x="207.2" y="492.4" width="17.6" height="17.6" rx="3.2"/><rect x="207.2" y="558" width="17.6" height="17.6" rx="3.2"/><rect x="239.2" y="492.4" width="17.6" height="17.6" rx="3.2"/><rect x="239.2" y="558" width="17.6" height="17.6" rx="3.2"/><rect x="271.2" y="492.4" width="17.6" height="17.6" rx="3.2"/><rect x="271.2" y="558" width="17.6" height="17.6" rx="3.2"/><rect x="146.4" y="525.2" width="17.6" height="17.6" rx="3.2"/><rect x="300" y="525.2" width="17.6" height="17.6" rx="3.2"/><rect x="54" y="484" width="28.8" height="84" rx="0.8"/><rect x="592" y="480" width="120" height="36" rx="3.2"/><path d="M600.8 488.8L703.2 488.8"/><path d="M600.8 480L600.8 516"/><path d="M703.2 480L703.2 516"/><path d="M634.9 488.8L634.9 516"/><path d="M669.1 488.8L669.1 516"/><rect x="628" y="528" width="48" height="24" rx="2"/><rect x="54" y="586" width="732" height="11.2" rx="1.2"/><circle cx="80.1" cy="591.6" r="3.6"/><circle cx="132.4" cy="591.6" r="3.6"/><circle cx="184.7" cy="591.6" r="3.6"/><circle cx="237" cy="591.6" r="3.6"/><circle cx="289.3" cy="591.6" r="3.6"/><circle cx="341.6" cy="591.6" r="3.6"/><circle cx="393.9" cy="591.6" r="3.6"/><circle cx="446.1" cy="591.6" r="3.6"/><circle cx="498.4" cy="591.6" r="3.6"/><circle cx="550.7" cy="591.6" r="3.6"/><circle cx="603" cy="591.6" r="3.6"/><circle cx="655.3" cy="591.6" r="3.6"/><circle cx="707.6" cy="591.6" r="3.6"/><circle cx="759.9" cy="591.6" r="3.6"/><rect x="778.8" y="40" width="11.2" height="540" rx="1.2"/><circle cx="784.4" cy="67" r="3.6"/><circle cx="784.4" cy="121" r="3.6"/><circle cx="784.4" cy="175" r="3.6"/><circle cx="784.4" cy="229" r="3.6"/><circle cx="784.4" cy="283" r="3.6"/><circle cx="784.4" cy="337" r="3.6"/><circle cx="784.4" cy="391" r="3.6"/><circle cx="784.4" cy="445" r="3.6"/><circle cx="784.4" cy="499" r="3.6"/><circle cx="784.4" cy="553" r="3.6"/><circle cx="484" cy="536" r="22"/><circle cx="484" cy="536" r="12.1"/><circle cx="484" cy="536" r="2"/><circle cx="744" cy="444" r="20"/><circle cx="744" cy="444" r="11"/><circle cx="744" cy="444" r="2"/></g>
+          <g class="pl-vazio-g" aria-hidden="true"><path class="pl-vazio" d="M62 210L402 458M402 210L62 458"/></g>
+          <g class="pl-paredes" aria-hidden="true">
+            <path class="pl-w pl-w--int" d="M184 30.9V144" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M304 30.9V48" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M304 88V197.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M184 174V197.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M416 194.9V196" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M46.9 196H504" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M538 196H553.1" pathLength="1"/>
+            <path class="pl-w pl-w--int" d="M416 392V393.1" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M552 29V52" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M48 29V56" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M45 32H352" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M512 32H555" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M48 120V216" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M552 176V216" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M552 376V395" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M413 392H432" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M536 392H555" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M416 392V404" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M48 456V475" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M416 460V475" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M45 472H64" pathLength="1"/>
+            <path class="pl-w pl-w--ext" d="M400 472H419" pathLength="1"/>
+          </g>
+          <g class="pl-aberturas" aria-hidden="true">
+            <path class="pl-jan" d="M550.1 52V176M553.9 52V176M549 52H555M549 176H555M550.1 216V376M553.9 216V376M549 216H555M549 376H555M432 390.1H536M432 393.9H536M432 389V395M536 389V395M64 470.1H400M64 473.9H400M64 469V475M400 469V475M46.1 216V456M49.9 216V456M45 216H51M45 456H51M414.1 404V460M417.9 404V460M413 404H419M413 460H419M352 30.1H512M352 33.9H512M352 29V35M512 29V35M46.1 56V120M49.9 56V120M45 56H51M45 120H51"/>
+            <path class="pl-gc" d="M552 32H792M792 32V600M48 600H792M48 472V600M416 196V392"/>
+            <path class="pl-porta" d="M538 196L538 162A34 34 0 0 0 504 196" pathLength="1"/>
+            <path class="pl-porta" d="M184 174L154 174A30 30 0 0 1 184 144" pathLength="1"/>
+          </g>
+          <g class="pl-textos" aria-hidden="true"><text class="pl-legenda" x="232" y="334">Vazio · pé-direito duplo</text></g>
+          <g class="pl-bussola" aria-hidden="true">
+            <circle cx="784" cy="646" r="17"/>
+            <g transform="rotate(180 784 646)">
+              <path class="pl-bussola__agulha" d="M784 633L788.5 650L784 647L779.5 650Z"/>
+              <text class="pl-bussola__n" x="784" y="622" transform="rotate(-180 784 622)">N</text>
+            </g>
+          </g>
+        </g>
+            <g class="pl-escala" aria-hidden="true"><rect class="pl-escala__cheio" x="50" y="642" width="40" height="5"/><rect class="pl-escala__vazio" x="90" y="642" width="40" height="5"/><rect class="pl-escala__cheio" x="130" y="642" width="120" height="5"/><text x="50" y="664">0</text><text x="90" y="664">1</text><text x="130" y="664">2</text><text x="250" y="664">5 m</text></g>
+          </svg>
+          <div class="pl-etiqueta" aria-hidden="true"><span class="pl-etiqueta__nome"></span><span class="pl-etiqueta__m"></span></div>
+        </figure>
+        <div class="pl-listas">
+              <ul class="pl-lista is-ativo" data-plano="180" role="list" aria-label="Ambientes da Suíte Ipê">
+                <li><button type="button" class="pl-chip" data-amb="living" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">01</span><span class="pl-chip__nome">Sala de estar e jantar</span><span class="pl-chip__m">75&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="varanda" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">02</span><span class="pl-chip__nome">Varanda</span><span class="pl-chip__m">40&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="cozinha" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">03</span><span class="pl-chip__nome">Copa</span><span class="pl-chip__m">26&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="master" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">04</span><span class="pl-chip__nome">Quarto principal</span><span class="pl-chip__m">43&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="suite2" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">05</span><span class="pl-chip__nome">Quarto 2</span><span class="pl-chip__m">23&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="suite3" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">06</span><span class="pl-chip__nome">Quarto 3</span><span class="pl-chip__m">22&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="office" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">07</span><span class="pl-chip__nome">Quarto 4</span><span class="pl-chip__m">13&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="lavabo" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">08</span><span class="pl-chip__nome">Lavabo</span><span class="pl-chip__m">4&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="servico" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">09</span><span class="pl-chip__nome">Rouparia</span><span class="pl-chip__m">13&nbsp;m²</span></button></li>
+              </ul>
+              <ul class="pl-lista" data-plano="240" role="list" aria-label="Ambientes da Suíte Jequitibá">
+                <li><button type="button" class="pl-chip" data-amb="living" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">01</span><span class="pl-chip__nome">Sala de estar e jantar</span><span class="pl-chip__m">91&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="varanda" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">02</span><span class="pl-chip__nome">Varanda</span><span class="pl-chip__m">60&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="cozinha" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">03</span><span class="pl-chip__nome">Copa</span><span class="pl-chip__m">28&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="master" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">04</span><span class="pl-chip__nome">Quarto principal</span><span class="pl-chip__m">54&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="suite2" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">05</span><span class="pl-chip__nome">Quarto 2</span><span class="pl-chip__m">24&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="suite3" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">06</span><span class="pl-chip__nome">Quarto 3</span><span class="pl-chip__m">23&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="suite4" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">07</span><span class="pl-chip__nome">Quarto 4</span><span class="pl-chip__m">21&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="intima" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">08</span><span class="pl-chip__nome">Quarto 5</span><span class="pl-chip__m">20&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="lavabo" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">09</span><span class="pl-chip__nome">Lavabo</span><span class="pl-chip__m">6&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="servico" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">10</span><span class="pl-chip__nome">Rouparia</span><span class="pl-chip__m">14&nbsp;m²</span></button></li>
+              </ul>
+              <ul class="pl-lista" data-plano="420i" role="list" aria-label="Ambientes da Cobertura Dossel, andar inferior">
+                <li><button type="button" class="pl-chip" data-amb="living" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">01</span><span class="pl-chip__nome">Sala com pé-direito duplo</span><span class="pl-chip__m">94&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="jantar" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">02</span><span class="pl-chip__nome">Jantar para 12</span><span class="pl-chip__m">52&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="varanda" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">03</span><span class="pl-chip__nome">Varanda</span><span class="pl-chip__m">62&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="cozinha" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">04</span><span class="pl-chip__nome">Cozinha</span><span class="pl-chip__m">30&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="escada" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">05</span><span class="pl-chip__nome">Hall da escada</span><span class="pl-chip__m">21&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="suite2" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">06</span><span class="pl-chip__nome">Quarto 2</span><span class="pl-chip__m">24&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="suite3" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">07</span><span class="pl-chip__nome">Quarto 3</span><span class="pl-chip__m">22&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="suite4" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">08</span><span class="pl-chip__nome">Quarto 4</span><span class="pl-chip__m">24&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="lavabo" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">09</span><span class="pl-chip__nome">Lavabo</span><span class="pl-chip__m">6&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="servico" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">10</span><span class="pl-chip__nome">Rouparia</span><span class="pl-chip__m">15&nbsp;m²</span></button></li>
+              </ul>
+              <ul class="pl-lista" data-plano="420s" role="list" aria-label="Ambientes da Cobertura Dossel, andar superior">
+                <li><button type="button" class="pl-chip" data-amb="terraco" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">01</span><span class="pl-chip__nome">Terraço com piscina</span><span class="pl-chip__m">177&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="master" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">02</span><span class="pl-chip__nome">Quarto principal</span><span class="pl-chip__m">74&nbsp;m²</span></button></li>
+                <li><button type="button" class="pl-chip" data-amb="mezanino" aria-pressed="false"><span class="pl-chip__n" aria-hidden="true">03</span><span class="pl-chip__nome">Mezanino e sala de cinema</span><span class="pl-chip__m">21&nbsp;m²</span></button></li>
+              </ul>
+        </div>
+      </div>
+
+      <div class="pl-info pl-info--base" data-reveal data-reveal-delay="0.08">
+        <div class="pl-pilha">
+          <div class="pl-tipo is-ativo" data-tipo="180">
+            <p class="pl-desc">Sala de estar e jantar abertas para a varanda, copa e quatro quartos voltados para as copas. Para famílias e viagens em grupo.</p>
+            <dl class="ficha pl-ficha">
+              <div><dt>Quartos</dt><dd>4</dd></div>
+              <div><dt>Hóspedes</dt><dd>Até 8</dd></div>
+              <div><dt>Varanda</dt><dd>40&nbsp;m²</dd></div>
+              <div><dt>Diferenciais</dt><dd>Copa e rouparia própria</dd></div>
+            </dl>
+          </div>
+          <div class="pl-tipo" data-tipo="240">
+            <p class="pl-desc">Sala com 13&nbsp;m de frente para a varanda de 60&nbsp;m² e cinco quartos. No quarto principal, closet duplo e banheira voltada para as copas.</p>
+            <dl class="ficha pl-ficha">
+              <div><dt>Quartos</dt><dd>5</dd></div>
+              <div><dt>Hóspedes</dt><dd>Até 10</dd></div>
+              <div><dt>Varanda</dt><dd>60&nbsp;m²</dd></div>
+              <div><dt>Diferenciais</dt><dd>Closet duplo e banheira</dd></div>
+            </dl>
+          </div>
+          <div class="pl-tipo" data-tipo="420">
+            <p class="pl-desc">Dois andares. Embaixo, a sala com pé-direito duplo, a cozinha e o jantar para 12; em cima, o quarto principal, uma sala de cinema e um terraço de 177&nbsp;m² com piscina privativa.</p>
+            <dl class="ficha pl-ficha">
+              <div><dt>Quartos</dt><dd>4</dd></div>
+              <div><dt>Hóspedes</dt><dd>Até 10</dd></div>
+              <div><dt>Terraço</dt><dd>177&nbsp;m²</dd></div>
+              <div><dt>Diferenciais</dt><dd>Piscina privativa e serviço de mordomo</dd></div>
+            </dl>
+          </div>
+        </div>
+        <a class="btn btn--latao pl-cta" data-wa="plantas" href="#contato">
+          <span class="btn__rotulo">Consultar disponibilidade</span>
+          <span class="btn__seta" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+        </a>
+        <p class="pl-nota">Áreas aproximadas. Plantas ilustrativas, fora de escala.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <!-- ======================================================================
+     DOBRA 4 · SPA E LAZER (#lazer) · fundo azul noite
+     Carrossel horizontal: no computador a rolagem vertical anda os painéis;
+     no celular/tablet vira carrossel de deslizar com setas. Painéis:
+     recepção, piscina, spa, restaurante e a lista "E mais dez espaços".
+     ====================================================================== -->
+<section id="lazer" class="lazer" data-dobra="lazer" data-tema="escuro" aria-labelledby="lazer-titulo">
+  <div class="lz-palco" data-lz-palco>
+    <div class="lz-trilha" data-lz-trilha>
+      <header class="lz-cabeca">
+        <p class="rotulo">Spa e lazer</p>
+        <h2 id="lazer-titulo" data-split>Um spa para passar o dia.</h2>
+        <p class="lz-apoio">
+          São 3.800&nbsp;m² de spa em dois andares, mais o lazer no térreo e na cobertura, desenhados pela Casa Ateliê, o mesmo estúdio das suítes. Abertos aos hóspedes das 7h às 22h.
+        </p>
+        <p class="lz-dica" aria-hidden="true">
+          <span class="lz-dica__linha"></span>
+          <span class="lz-dica__texto lz-dica__texto--pin">Role para percorrer</span>
+          <span class="lz-dica__texto lz-dica__texto--toque">Deslize para o lado</span>
+        </p>
+      </header>
+
+      <ol class="lz-lista" id="lz-lista" role="list" aria-label="Spa e áreas comuns do BUDAN" tabindex="0" data-lz-lista>
+        <li class="lz-painel lz-painel--retrato">
+          <figure class="lz-painel__fig">
+            <div class="lz-painel__foto">
+              <img
+                src="./assets/lazer-lobby-800-BLMJUEwl.webp"
+                srcset="./assets/lazer-lobby-480-0yDwDOE0.webp 480w, ./assets/lazer-lobby-800-BLMJUEwl.webp 800w, ./assets/lazer-lobby-1200-AcuyHYI7.webp 1200w, ./assets/lazer-lobby-1600-wjyopJRR.webp 1600w"
+                sizes="(min-width: 1024px) 34vw, (min-width: 768px) 46vw, 80vw"
+                width="1600"
+                height="1986"
+                alt="Recepção de pé-direito duplo revestida de madeira, com claraboia e uma árvore junto ao pano de vidro"
+                loading="lazy"
+                decoding="async"
+                draggable="false"
+              />
+            </div>
+            <figcaption class="lz-painel__info">
+              <p class="lz-painel__meta">
+                <span class="lz-painel__num">01<span class="lz-painel__total">/04</span></span>
+                <span class="lz-painel__legenda">Perspectiva ilustrativa</span>
+              </p>
+              <h3 class="lz-painel__nome">Recepção</h3>
+              <p class="lz-painel__texto">Pé-direito duplo, claraboia e check-in sentado, sem balcão.</p>
+            </figcaption>
+          </figure>
+        </li>
+
+        <li class="lz-painel lz-painel--largo">
+          <figure class="lz-painel__fig">
+            <div class="lz-painel__foto">
+              <img
+                src="./assets/lazer-piscina-1200-CdswAm07.webp"
+                srcset="./assets/lazer-piscina-480-R3FYqkHB.webp 480w, ./assets/lazer-piscina-800-BYmHff3T.webp 800w, ./assets/lazer-piscina-1200-CdswAm07.webp 1200w, ./assets/lazer-piscina-1600-TOXtZMD8.webp 1600w, ./assets/lazer-piscina-2400-mABJUbnL.webp 2400w"
+                sizes="(min-width: 1024px) 72vw, (min-width: 768px) 46vw, 80vw"
+                width="2400"
+                height="1340"
+                alt="Piscina de borda infinita na cobertura, com espreguiçadeiras, oliveiras e a cidade ao entardecer"
+                loading="lazy"
+                decoding="async"
+                draggable="false"
+              />
+            </div>
+            <figcaption class="lz-painel__info">
+              <p class="lz-painel__meta">
+                <span class="lz-painel__num">02<span class="lz-painel__total">/04</span></span>
+                <span class="lz-painel__legenda">Perspectiva ilustrativa</span>
+              </p>
+              <h3 class="lz-painel__nome">Piscina na cobertura</h3>
+              <p class="lz-painel__texto">Borda infinita de 30 m sobre as copas, aquecida o ano inteiro.</p>
+            </figcaption>
+          </figure>
+        </li>
+
+        <li class="lz-painel lz-painel--retrato">
+          <figure class="lz-painel__fig">
+            <div class="lz-painel__foto">
+              <img
+                src="./assets/lazer-spa-800-C9dFz0qp.webp"
+                srcset="./assets/lazer-spa-480-DlvXISK2.webp 480w, ./assets/lazer-spa-800-C9dFz0qp.webp 800w, ./assets/lazer-spa-1200-DpOhtQVw.webp 1200w, ./assets/lazer-spa-1600-D2JDdZCN.webp 1600w"
+                sizes="(min-width: 1024px) 34vw, (min-width: 768px) 46vw, 80vw"
+                width="1600"
+                height="1986"
+                alt="Spa com piscina coberta de raia em pedra verde, paredes de travertino e luz zenital"
+                loading="lazy"
+                decoding="async"
+                draggable="false"
+              />
+            </div>
+            <figcaption class="lz-painel__info">
+              <p class="lz-painel__meta">
+                <span class="lz-painel__num">03<span class="lz-painel__total">/04</span></span>
+                <span class="lz-painel__legenda">Perspectiva ilustrativa</span>
+              </p>
+              <h3 class="lz-painel__nome">Spa com raia coberta</h3>
+              <p class="lz-painel__texto">Raia aquecida de 25 m sob luz zenital, hammam, sauna seca e sala de descanso.</p>
+            </figcaption>
+          </figure>
+        </li>
+
+        <li class="lz-painel lz-painel--retrato">
+          <figure class="lz-painel__fig">
+            <div class="lz-painel__foto">
+              <img
+                src="./assets/lazer-terraco-800-CeBGRTzH.webp"
+                srcset="./assets/lazer-terraco-480-TWhTbCO6.webp 480w, ./assets/lazer-terraco-800-CeBGRTzH.webp 800w, ./assets/lazer-terraco-1200-BQogvPJz.webp 1200w, ./assets/lazer-terraco-1600-C9XYU6aD.webp 1600w"
+                sizes="(min-width: 1024px) 34vw, (min-width: 768px) 46vw, 80vw"
+                width="1600"
+                height="1986"
+                alt="Restaurante no terraço, com mesa longa de madeira, luminárias pendentes e vista para as árvores e a cidade"
+                loading="lazy"
+                decoding="async"
+                draggable="false"
+              />
+            </div>
+            <figcaption class="lz-painel__info">
+              <p class="lz-painel__meta">
+                <span class="lz-painel__num">04<span class="lz-painel__total">/04</span></span>
+                <span class="lz-painel__legenda">Perspectiva ilustrativa</span>
+              </p>
+              <h3 class="lz-painel__nome">Restaurante no terraço</h3>
+              <p class="lz-painel__texto">Café da manhã até as 10h30 e jantar com cozinha de estação.</p>
+            </figcaption>
+          </figure>
+        </li>
+
+        <li class="lz-painel lz-painel--fim">
+          <div class="lz-fim">
+            <p class="rotulo">Também no BUDAN</p>
+            <h3 class="lz-fim__titulo">E mais dez espaços para hóspedes.</h3>
+            <ul class="lz-fim__lista" role="list">
+              <li>Doze salas de tratamento</li>
+              <li>Hammam e sauna seca</li>
+              <li>Fitness de 600 m²</li>
+              <li>Cinema com 24 lugares</li>
+              <li>Salão de jogos e simulador de golfe</li>
+              <li>Kids club</li>
+              <li>Rooftop bar</li>
+              <li>Adega com sala de degustação</li>
+              <li>Biblioteca</li>
+              <li>Pet friendly</li>
+            </ul>
+            <a class="btn btn--latao lz-fim__btn" data-wa="lazer" href="#contato">
+              <span class="btn__rotulo">Agendar tratamento no spa</span>
+              <span class="btn__seta" aria-hidden="true"
+                ><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 8h10M9 4l4 4-4 4" /></svg
+              ></span>
+            </a>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <div class="wrap lz-controles">
+      <p class="lz-contador" aria-hidden="true">
+        <span class="lz-contador__janela"><span class="lz-contador__atual">01</span></span>
+        <span class="lz-contador__total">/ 04</span>
+      </p>
+      <div class="lz-progresso" aria-hidden="true"><span class="lz-progresso__fill"></span></div>
+      <div class="lz-setas">
+        <button type="button" class="lz-seta" data-lz-nav="-1" aria-label="Área anterior" aria-controls="lz-lista">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M13 8H3M7 4 3 8l4 4" /></svg>
+        </button>
+        <button type="button" class="lz-seta" data-lz-nav="1" aria-label="Próxima área" aria-controls="lz-lista">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg>
+        </button>
+      </div>
+      <p class="sr-only" aria-live="polite" data-lz-aviso></p>
+    </div>
+  </div>
+</section>
+
+      <!-- ======================================================================
+     DOBRA 5 · LOCALIZAÇÃO (#localizacao) · fundo linho
+     Lista de pontos próximos (botões que acendem o trajeto no mapa SVG
+     ilustrativo) e a foto aérea do hotel (bairro-budan-*.webp).
+     ====================================================================== -->
+<section id="localizacao" class="localizacao" data-dobra="localizacao" data-tema="claro" aria-labelledby="localizacao-titulo">
+  <div class="wrap">
+    <header class="loc-cabeca">
+      <div class="loc-cabeca__titulo">
+        <p class="rotulo">Localização</p>
+        <h2 id="localizacao-titulo" data-split>O Jardim Europa a poucos passos.</h2>
+      </div>
+      <div class="loc-cabeca__apoio" data-reveal data-reveal-delay="0.15">
+        <p class="loc-apoio">
+          Ruas arborizadas e silenciosas e, a poucos minutos, museus, a Oscar Freire e o maior parque da cidade.
+        </p>
+        <p class="loc-endereco">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+            <path d="M8 14.5s4.5-4.2 4.5-7.6a4.5 4.5 0 0 0-9 0c0 3.4 4.5 7.6 4.5 7.6Z" />
+            <circle cx="8" cy="6.9" r="1.6" />
+          </svg>
+          <span>Rua Exemplo, 000, Jardim Europa, São Paulo – SP</span>
+        </p>
+      </div>
+    </header>
+
+    <div class="loc-corpo" data-loc-corpo>
+      <div class="loc-pontos">
+        <p class="sr-only" id="loc-dica">Destaca o trajeto no mapa ilustrativo.</p>
+        <ol class="loc-lista" role="list" aria-label="Tempos aproximados a partir do hotel" data-loc-lista>
+          <li>
+            <button type="button" class="loc-item" data-loc="mis" aria-pressed="false" aria-describedby="loc-dica">
+              <span class="num loc-item__num" data-loc-num="5" aria-hidden="true">5<small>min</small></span>
+              <span class="loc-item__corpo">
+                <span class="loc-item__nome">MIS – Museu da Imagem e do Som</span>
+                <span class="loc-item__modo"><span class="sr-only">5 minutos </span>a pé</span>
+              </span>
+              <svg class="loc-item__seta" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="loc-item" data-loc="oscar" aria-pressed="false" aria-describedby="loc-dica">
+              <span class="num loc-item__num" data-loc-num="8" aria-hidden="true">8<small>min</small></span>
+              <span class="loc-item__corpo">
+                <span class="loc-item__nome">Rua Oscar Freire</span>
+                <span class="loc-item__modo"><span class="sr-only">8 minutos </span>a pé</span>
+              </span>
+              <svg class="loc-item__seta" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="loc-item" data-loc="pinheiros" aria-pressed="false" aria-describedby="loc-dica">
+              <span class="num loc-item__num" data-loc-num="6" aria-hidden="true">6<small>min</small></span>
+              <span class="loc-item__corpo">
+                <span class="loc-item__nome">Clube Pinheiros</span>
+                <span class="loc-item__modo"><span class="sr-only">6 minutos </span>de carro</span>
+              </span>
+              <svg class="loc-item__seta" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="loc-item" data-loc="iguatemi" aria-pressed="false" aria-describedby="loc-dica">
+              <span class="num loc-item__num" data-loc-num="7" aria-hidden="true">7<small>min</small></span>
+              <span class="loc-item__corpo">
+                <span class="loc-item__nome">Shopping Iguatemi</span>
+                <span class="loc-item__modo"><span class="sr-only">7 minutos </span>de carro</span>
+              </span>
+              <svg class="loc-item__seta" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="loc-item" data-loc="farialima" aria-pressed="false" aria-describedby="loc-dica">
+              <span class="num loc-item__num" data-loc-num="6" aria-hidden="true">6<small>min</small></span>
+              <span class="loc-item__corpo">
+                <span class="loc-item__nome">Av. Brigadeiro Faria Lima</span>
+                <span class="loc-item__modo"><span class="sr-only">6 minutos </span>de carro</span>
+              </span>
+              <svg class="loc-item__seta" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="loc-item" data-loc="ibirapuera" aria-pressed="false" aria-describedby="loc-dica">
+              <span class="num loc-item__num" data-loc-num="10" aria-hidden="true">10<small>min</small></span>
+              <span class="loc-item__corpo">
+                <span class="loc-item__nome">Parque do Ibirapuera</span>
+                <span class="loc-item__modo"><span class="sr-only">10 minutos </span>de carro</span>
+              </span>
+              <svg class="loc-item__seta" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg>
+            </button>
+          </li>
+        </ol>
+      </div>
+
+      <figure class="loc-mapa" data-loc-mapa>
+        <svg class="loc-mapa__svg" viewBox="0 0 640 560" role="img" aria-labelledby="loc-mapa-titulo loc-mapa-desc" preserveAspectRatio="xMidYMid meet">
+          <title id="loc-mapa-titulo">Mapa ilustrativo do entorno</title>
+          <desc id="loc-mapa-desc">
+            O BUDAN no centro do Jardim Europa, com trajetos até o MIS, a Rua Oscar Freire, o Clube Pinheiros, o Shopping
+            Iguatemi, a Avenida Brigadeiro Faria Lima e o Parque do Ibirapuera.
+          </desc>
+          <defs>
+            <path id="loc-via-faria" d="M 92 560 C 110 430 150 300 236 0" />
+            <path id="loc-via-brasil" d="M 0 250 C 190 226 420 184 640 140" />
+          </defs>
+
+          <!-- áreas verdes -->
+          <g class="loc-verdes">
+            <path class="loc-parque" d="M 520 252 C 566 232 618 236 640 244 L 640 560 L 540 560 C 524 500 532 448 524 404 C 518 370 506 300 520 252 Z" />
+            <path class="loc-lago" d="M 566 352 C 584 334 616 340 618 364 C 620 388 596 404 578 396 C 560 388 552 368 566 352 Z" />
+            <path class="loc-clube" d="M 150 420 C 168 398 222 400 240 422 C 256 444 242 482 210 490 C 178 496 146 472 143 450 C 141 437 144 428 150 420 Z" />
+          </g>
+          <g class="loc-copas">
+            <circle class="loc-copa loc-copa--b" cx="469.4" cy="250.4" r="4.8" />
+            <circle class="loc-copa" cx="354.0" cy="317.3" r="4.3" />
+            <circle class="loc-copa" cx="328.5" cy="450.5" r="2.9" />
+            <circle class="loc-copa" cx="469.6" cy="203.0" r="5.2" />
+            <circle class="loc-copa" cx="436.4" cy="278.4" r="2.3" />
+            <circle class="loc-copa" cx="200.5" cy="477.2" r="4.6" />
+            <circle class="loc-copa loc-copa--b" cx="390.4" cy="448.7" r="4.4" />
+            <circle class="loc-copa" cx="208.6" cy="341.2" r="5.4" />
+            <circle class="loc-copa" cx="293.7" cy="345.1" r="2.6" />
+            <circle class="loc-copa" cx="380.1" cy="524.9" r="3.5" />
+            <circle class="loc-copa" cx="441.1" cy="520.0" r="5.5" />
+            <circle class="loc-copa" cx="385.4" cy="294.4" r="3.4" />
+            <circle class="loc-copa" cx="334.9" cy="420.0" r="2.6" />
+            <circle class="loc-copa" cx="386.8" cy="311.8" r="3.7" />
+            <circle class="loc-copa loc-copa--b" cx="229.5" cy="557.9" r="3.2" />
+            <circle class="loc-copa loc-copa--b" cx="444.7" cy="254.6" r="4.3" />
+            <circle class="loc-copa loc-copa--b" cx="301.7" cy="258.8" r="5.6" />
+            <circle class="loc-copa" cx="417.5" cy="313.6" r="4.5" />
+            <circle class="loc-copa" cx="150.5" cy="524.1" r="5.6" />
+            <circle class="loc-copa" cx="413.2" cy="468.9" r="5.0" />
+            <circle class="loc-copa loc-copa--b" cx="341.3" cy="385.6" r="2.7" />
+            <circle class="loc-copa loc-copa--b" cx="241.4" cy="230.6" r="3.3" />
+            <circle class="loc-copa loc-copa--b" cx="446.5" cy="354.5" r="2.2" />
+            <circle class="loc-copa loc-copa--b" cx="291.0" cy="404.0" r="3.7" />
+            <circle class="loc-copa" cx="243.8" cy="354.3" r="2.4" />
+            <circle class="loc-copa" cx="306.7" cy="500.2" r="2.8" />
+            <circle class="loc-copa" cx="420.9" cy="357.3" r="3.3" />
+            <circle class="loc-copa loc-copa--b" cx="193.1" cy="379.0" r="2.5" />
+            <circle class="loc-copa" cx="188.7" cy="277.8" r="4.9" />
+            <circle class="loc-copa" cx="149.9" cy="415.3" r="3.8" />
+            <circle class="loc-copa" cx="308.4" cy="528.6" r="3.2" />
+            <circle class="loc-copa" cx="298.6" cy="343.2" r="3.2" />
+            <circle class="loc-copa" cx="297.9" cy="383.4" r="2.8" />
+            <circle class="loc-copa" cx="221.7" cy="477.9" r="3.8" />
+            <circle class="loc-copa loc-copa--b" cx="469.6" cy="480.0" r="2.5" />
+            <circle class="loc-copa" cx="209.7" cy="485.2" r="3.4" />
+            <circle class="loc-copa" cx="444.1" cy="415.3" r="2.8" />
+            <circle class="loc-copa loc-copa--b" cx="344.4" cy="422.2" r="5.3" />
+            <circle class="loc-copa loc-copa--b" cx="177.9" cy="509.3" r="3.6" />
+            <circle class="loc-copa" cx="365.9" cy="446.6" r="3.6" />
+            <circle class="loc-copa" cx="292.0" cy="238.4" r="3.9" />
+            <circle class="loc-copa" cx="467.3" cy="510.4" r="3.0" />
+            <circle class="loc-copa loc-copa--b" cx="278.5" cy="511.8" r="4.1" />
+            <circle class="loc-copa loc-copa--b" cx="332.3" cy="275.6" r="4.5" />
+            <circle class="loc-copa" cx="428.4" cy="267.6" r="3.4" />
+            <circle class="loc-copa loc-copa--b" cx="331.5" cy="528.0" r="4.7" />
+            <circle class="loc-copa" cx="175.7" cy="411.0" r="4.0" />
+            <circle class="loc-copa" cx="361.5" cy="453.0" r="4.5" />
+            <circle class="loc-copa loc-copa--b" cx="432.3" cy="307.4" r="3.2" />
+            <circle class="loc-copa" cx="188.8" cy="321.0" r="2.5" />
+            <circle class="loc-copa loc-copa--b" cx="313.3" cy="481.0" r="2.7" />
+            <circle class="loc-copa" cx="322.4" cy="422.0" r="3.4" />
+            <circle class="loc-copa" cx="311.8" cy="250.7" r="2.4" />
+            <circle class="loc-copa" cx="274.8" cy="532.1" r="2.9" />
+            <circle class="loc-copa" cx="429.4" cy="430.9" r="4.1" />
+            <circle class="loc-copa" cx="287.8" cy="241.0" r="5.5" />
+            <circle class="loc-copa" cx="240.1" cy="378.9" r="3.8" />
+            <circle class="loc-copa loc-copa--b" cx="374.6" cy="556.6" r="4.6" />
+            <circle class="loc-copa" cx="308.0" cy="288.9" r="3.5" />
+            <circle class="loc-copa" cx="340.9" cy="304.7" r="3.3" />
+            <circle class="loc-copa" cx="178.8" cy="363.2" r="2.7" />
+            <circle class="loc-copa" cx="163.8" cy="388.6" r="3.1" />
+            <circle class="loc-copa loc-copa--b" cx="344.4" cy="336.2" r="5.6" />
+            <circle class="loc-copa" cx="346.5" cy="251.5" r="2.3" />
+            <circle class="loc-copa" cx="240.5" cy="483.9" r="5.5" />
+            <circle class="loc-copa loc-copa--b" cx="230.7" cy="553.7" r="5.6" />
+            <circle class="loc-copa loc-copa--b" cx="301.1" cy="515.3" r="4.6" />
+            <circle class="loc-copa loc-copa--b" cx="392.0" cy="277.6" r="5.0" />
+            <circle class="loc-copa loc-copa--b" cx="403.1" cy="281.2" r="5.6" />
+            <circle class="loc-copa loc-copa--b" cx="465.8" cy="522.2" r="4.8" />
+            <circle class="loc-copa" cx="208.5" cy="362.8" r="5.4" />
+            <circle class="loc-copa" cx="349.8" cy="442.3" r="4.4" />
+            <circle class="loc-copa" cx="353.2" cy="355.0" r="5.4" />
+            <circle class="loc-copa" cx="130.8" cy="479.5" r="5.5" />
+            <circle class="loc-copa loc-copa--b" cx="248.3" cy="556.4" r="5.5" />
+            <circle class="loc-copa" cx="326.1" cy="356.8" r="3.0" />
+            <circle class="loc-copa loc-copa--b" cx="301.0" cy="404.3" r="2.4" />
+            <circle class="loc-copa loc-copa--b" cx="350.9" cy="259.8" r="2.5" />
+            <circle class="loc-copa" cx="214.2" cy="452.8" r="3.5" />
+            <circle class="loc-copa loc-copa--b" cx="349.8" cy="484.3" r="4.7" />
+            <circle class="loc-copa" cx="388.7" cy="408.2" r="5.0" />
+            <circle class="loc-copa" cx="323.5" cy="500.0" r="3.3" />
+            <circle class="loc-copa" cx="396.7" cy="430.1" r="3.0" />
+            <circle class="loc-copa loc-copa--b" cx="465.5" cy="419.0" r="3.0" />
+            <circle class="loc-copa" cx="303.8" cy="399.0" r="4.0" />
+            <circle class="loc-copa loc-copa--b" cx="436.4" cy="527.5" r="2.4" />
+            <circle class="loc-copa loc-copa--b" cx="453.9" cy="485.9" r="5.7" />
+            <circle class="loc-copa loc-copa--b" cx="397.2" cy="388.9" r="5.0" />
+            <circle class="loc-copa" cx="340.1" cy="434.4" r="5.5" />
+            <circle class="loc-copa loc-copa--b" cx="254.4" cy="472.7" r="4.8" />
+            <circle class="loc-copa loc-copa--b" cx="267.7" cy="420.0" r="3.0" />
+            <circle class="loc-copa" cx="393.4" cy="465.5" r="2.5" />
+            <circle class="loc-copa" cx="318.8" cy="262.5" r="2.7" />
+            <circle class="loc-copa" cx="380.6" cy="356.5" r="3.1" />
+            <circle class="loc-copa loc-copa--b" cx="471.6" cy="266.0" r="4.7" />
+            <circle class="loc-copa loc-copa--b" cx="428.6" cy="285.0" r="4.2" />
+            <circle class="loc-copa" cx="408.0" cy="505.4" r="5.3" />
+            <circle class="loc-copa" cx="254.8" cy="356.3" r="5.5" />
+            <circle class="loc-copa" cx="244.8" cy="331.4" r="5.5" />
+            <circle class="loc-copa loc-copa--b" cx="226.4" cy="390.6" r="3.5" />
+            <circle class="loc-copa loc-copa--b" cx="134.5" cy="534.3" r="3.2" />
+            <circle class="loc-copa" cx="196.7" cy="353.2" r="5.4" />
+            <circle class="loc-copa loc-copa--b" cx="378.3" cy="557.3" r="4.9" />
+            <circle class="loc-copa loc-copa--b" cx="355.5" cy="289.7" r="2.5" />
+            <circle class="loc-copa loc-copa--b" cx="291.3" cy="435.9" r="2.9" />
+            <circle class="loc-copa" cx="469.9" cy="337.9" r="3.7" />
+            <circle class="loc-copa loc-copa--b" cx="309.2" cy="434.6" r="4.2" />
+            <circle class="loc-copa" cx="433.9" cy="547.6" r="2.8" />
+            <circle class="loc-copa" cx="353.6" cy="424.4" r="4.9" />
+            <circle class="loc-copa" cx="238.4" cy="343.5" r="4.3" />
+            <circle class="loc-copa" cx="162.0" cy="351.7" r="2.6" />
+            <circle class="loc-copa" cx="459.9" cy="460.5" r="4.5" />
+            <circle class="loc-copa" cx="193.6" cy="301.9" r="2.5" />
+            <circle class="loc-copa" cx="346.0" cy="314.7" r="5.3" />
+            <circle class="loc-copa loc-copa--b" cx="307.4" cy="223.9" r="3.9" />
+            <circle class="loc-copa" cx="393.6" cy="510.7" r="3.3" />
+            <circle class="loc-copa" cx="279.5" cy="351.4" r="4.1" />
+            <circle class="loc-copa" cx="313.4" cy="458.7" r="2.9" />
+            <circle class="loc-copa loc-copa--b" cx="380.7" cy="301.1" r="2.5" />
+            <circle class="loc-copa" cx="291.8" cy="391.6" r="2.5" />
+            <circle class="loc-copa loc-copa--b" cx="367.1" cy="157.5" r="5.4" />
+            <circle class="loc-copa" cx="338.0" cy="71.2" r="2.4" />
+            <circle class="loc-copa loc-copa--b" cx="258.1" cy="190.0" r="3.3" />
+            <circle class="loc-copa" cx="544.3" cy="50.5" r="4.4" />
+            <circle class="loc-copa" cx="456.2" cy="48.8" r="3.0" />
+            <circle class="loc-copa" cx="536.6" cy="8.0" r="3.9" />
+            <circle class="loc-copa loc-copa--b" cx="301.9" cy="59.2" r="5.1" />
+            <circle class="loc-copa loc-copa--b" cx="395.3" cy="30.5" r="4.0" />
+            <circle class="loc-copa loc-copa--b" cx="441.3" cy="103.6" r="5.6" />
+            <circle class="loc-copa" cx="221.5" cy="69.5" r="3.2" />
+            <circle class="loc-copa" cx="323.3" cy="23.6" r="5.5" />
+            <circle class="loc-copa loc-copa--b" cx="402.0" cy="67.9" r="5.6" />
+            <circle class="loc-copa" cx="616.2" cy="6.0" r="3.0" />
+            <circle class="loc-copa" cx="567.9" cy="62.6" r="3.6" />
+            <circle class="loc-copa" cx="273.9" cy="25.3" r="2.6" />
+            <circle class="loc-copa loc-copa--b" cx="225.2" cy="30.6" r="2.7" />
+            <circle class="loc-copa loc-copa--b" cx="273.2" cy="150.0" r="2.9" />
+            <circle class="loc-copa loc-copa--b" cx="259.5" cy="143.5" r="3.8" />
+            <circle class="loc-copa loc-copa--b" cx="606.4" cy="17.8" r="2.3" />
+            <circle class="loc-copa" cx="284.8" cy="106.6" r="4.8" />
+            <circle class="loc-copa" cx="364.5" cy="123.9" r="2.8" />
+            <circle class="loc-copa" cx="454.5" cy="64.0" r="5.3" />
+            <circle class="loc-copa" cx="338.7" cy="153.6" r="3.7" />
+            <circle class="loc-copa" cx="285.3" cy="184.8" r="2.2" />
+            <circle class="loc-copa" cx="369.5" cy="71.5" r="4.8" />
+            <circle class="loc-copa" cx="290.5" cy="175.8" r="4.3" />
+            <circle class="loc-copa" cx="582.0" cy="270.7" r="4.8" />
+            <circle class="loc-copa" cx="635.0" cy="527.5" r="2.3" />
+            <circle class="loc-copa loc-copa--b" cx="624.7" cy="381.3" r="2.3" />
+            <circle class="loc-copa loc-copa--b" cx="571.1" cy="507.6" r="4.6" />
+            <circle class="loc-copa loc-copa--b" cx="620.4" cy="458.1" r="4.6" />
+            <circle class="loc-copa" cx="549.6" cy="535.7" r="3.6" />
+            <circle class="loc-copa" cx="624.6" cy="546.3" r="2.7" />
+            <circle class="loc-copa loc-copa--b" cx="579.4" cy="476.2" r="2.2" />
+            <circle class="loc-copa" cx="538.6" cy="489.2" r="4.8" />
+            <circle class="loc-copa loc-copa--b" cx="572.5" cy="276.2" r="3.9" />
+            <circle class="loc-copa loc-copa--b" cx="601.9" cy="525.5" r="4.1" />
+            <circle class="loc-copa" cx="534.2" cy="429.0" r="5.0" />
+            <circle class="loc-copa" cx="639.2" cy="346.3" r="4.6" />
+            <circle class="loc-copa" cx="624.7" cy="311.2" r="2.2" />
+            <circle class="loc-copa loc-copa--b" cx="536.3" cy="441.8" r="5.1" />
+            <circle class="loc-copa" cx="549.7" cy="269.4" r="2.7" />
+            <circle class="loc-copa" cx="567.1" cy="447.1" r="4.3" />
+            <circle class="loc-copa" cx="598.3" cy="498.7" r="3.4" />
+            <circle class="loc-copa loc-copa--b" cx="609.6" cy="279.0" r="5.1" />
+            <circle class="loc-copa loc-copa--b" cx="576.5" cy="546.9" r="2.3" />
+            <circle class="loc-copa loc-copa--b" cx="617.7" cy="434.9" r="5.0" />
+            <circle class="loc-copa" cx="534.2" cy="440.6" r="5.1" />
+            <circle class="loc-copa" cx="539.3" cy="257.0" r="4.5" />
+            <circle class="loc-copa" cx="556.7" cy="556.6" r="2.4" />
+            <circle class="loc-copa loc-copa--b" cx="606.8" cy="323.4" r="2.9" />
+            <circle class="loc-copa" cx="556.4" cy="364.4" r="4.4" />
+            <circle class="loc-copa loc-copa--b" cx="593.0" cy="499.8" r="2.4" />
+            <circle class="loc-copa loc-copa--b" cx="570.7" cy="442.2" r="4.1" />
+            <circle class="loc-copa loc-copa--b" cx="636.2" cy="377.2" r="5.5" />
+            <circle class="loc-copa" cx="537.6" cy="481.8" r="5.1" />
+            <circle class="loc-copa loc-copa--b" cx="576.2" cy="463.1" r="5.6" />
+            <circle class="loc-copa loc-copa--b" cx="553.6" cy="445.6" r="2.3" />
+            <circle class="loc-copa loc-copa--b" cx="578.4" cy="319.6" r="2.4" />
+            <circle class="loc-copa loc-copa--b" cx="556.4" cy="552.2" r="4.2" />
+            <circle class="loc-copa" cx="634.2" cy="416.1" r="2.6" />
+            <circle class="loc-copa" cx="541.8" cy="472.1" r="4.3" />
+            <circle class="loc-copa loc-copa--b" cx="565.8" cy="422.9" r="4.2" />
+            <circle class="loc-copa loc-copa--b" cx="557.2" cy="288.8" r="2.3" />
+            <circle class="loc-copa" cx="587.7" cy="280.5" r="4.8" />
+            <circle class="loc-copa" cx="612.2" cy="298.9" r="2.9" />
+            <circle class="loc-copa" cx="532.0" cy="507.0" r="2.9" />
+            <circle class="loc-copa" cx="622.5" cy="258.9" r="5.0" />
+            <circle class="loc-copa" cx="532.6" cy="294.8" r="3.7" />
+            <circle class="loc-copa" cx="557.2" cy="324.8" r="3.1" />
+            <circle class="loc-copa loc-copa--b" cx="589.2" cy="321.2" r="4.9" />
+            <circle class="loc-copa" cx="542.5" cy="484.8" r="3.2" />
+          </g>
+
+          <!-- ruas (ilustrativas) -->
+          <g class="loc-ruas">
+            <path d="M 196 112 L 566 34" />
+            <path d="M 210 172 L 600 90" />
+            <path d="M 180 60 L 470 0" />
+            <path d="M 380 262 L 346 40" />
+            <path d="M 300 214 L 270 0" />
+            <path d="M 462 190 L 434 0" />
+            <path d="M 548 168 L 522 0" />
+            <path d="M 330 322 L 262 300 Q 246 294 240 278 L 222 214 L 200 140" />
+            <path d="M 262 300 Q 232 290 200 285 L 140 274" />
+            <path d="M 302 358 Q 296 374 280 384 L 160 470" />
+            <path d="M 318 318 Q 350 318 384 322 L 446 330 Q 466 332 476 338" />
+            <path d="M 180 330 C 214 340 246 360 256 400" />
+            <path d="M 226 520 C 260 490 300 470 352 466 S 430 480 470 470" />
+            <path d="M 404 262 C 430 280 444 300 446 330 S 440 400 420 430" />
+            <path d="M 330 380 C 360 396 400 404 452 400" />
+            <path d="M 160 360 C 190 370 220 372 250 366" />
+            <path d="M 300 470 C 320 500 340 530 344 560" />
+            <path d="M 380 420 C 396 450 400 500 396 560" />
+            <path d="M 250 240 C 280 250 306 246 340 236" />
+          </g>
+          <g class="loc-avenidas">
+            <use href="#loc-via-faria" />
+            <use href="#loc-via-brasil" />
+            <path d="M 406 185 L 392 214 L 352 270 Q 340 284 332 296 L 302 358 L 282 420 C 276 460 272 510 270 560" />
+            <path d="M 470 128 C 468 230 480 380 506 560" />
+          </g>
+          <g class="loc-vias" aria-hidden="true">
+            <text><textPath href="#loc-via-faria" startOffset="7%">Av. Brig. Faria Lima</textPath></text>
+            <text><textPath href="#loc-via-brasil" startOffset="3%">Av. Brasil</textPath></text>
+          </g>
+
+          <!-- trajetos: partem da torre (pathLength=1 para o desenho) -->
+          <g class="loc-rotas">
+            <path class="loc-rota" data-rota="mis" pathLength="1" d="M 318 318 L 332 296 Q 340 284 352 270 L 392 214" />
+            <path class="loc-rota" data-rota="oscar" pathLength="1" d="M 318 318 L 332 296 Q 340 284 352 270 L 376 236 L 352 79" />
+            <path class="loc-rota" data-rota="pinheiros" pathLength="1" d="M 318 318 L 302 358 Q 296 374 280 384 L 196 446" />
+            <path class="loc-rota" data-rota="iguatemi" pathLength="1" d="M 318 318 L 262 300 Q 246 294 240 278 L 222 214 L 206 166" />
+            <path class="loc-rota" data-rota="farialima" pathLength="1" d="M 318 318 L 262 300 Q 232 290 200 285 L 157 278" />
+            <path class="loc-rota" data-rota="ibirapuera" pathLength="1" d="M 318 318 Q 350 318 384 322 L 446 330 Q 466 332 476 338 L 514 344" />
+          </g>
+
+          <!-- pontos de interesse -->
+          <g class="loc-pontos-mapa">
+            <g class="loc-ponto" data-ponto="mis" transform="translate(392 214)">
+              <circle class="loc-ponto__alvo" r="20" />
+              <g class="loc-ponto__marca"><g class="loc-ponto__escala"><circle class="loc-ponto__anel" r="7" /><circle class="loc-ponto__nucleo" r="3" /></g></g>
+              <text class="loc-ponto__rotulo" x="13" y="5">MIS</text>
+            </g>
+            <g class="loc-ponto" data-ponto="oscar" transform="translate(352 79)">
+              <circle class="loc-ponto__alvo" r="20" />
+              <g class="loc-ponto__marca"><g class="loc-ponto__escala"><circle class="loc-ponto__anel" r="7" /><circle class="loc-ponto__nucleo" r="3" /></g></g>
+              <text class="loc-ponto__rotulo" x="13" y="-8">Oscar Freire</text>
+            </g>
+            <g class="loc-ponto" data-ponto="pinheiros" transform="translate(196 446)">
+              <circle class="loc-ponto__alvo" r="20" />
+              <g class="loc-ponto__marca"><g class="loc-ponto__escala"><circle class="loc-ponto__anel" r="7" /><circle class="loc-ponto__nucleo" r="3" /></g></g>
+              <text class="loc-ponto__rotulo" x="0" y="28" text-anchor="middle">Clube Pinheiros</text>
+            </g>
+            <g class="loc-ponto" data-ponto="iguatemi" transform="translate(206 166)">
+              <circle class="loc-ponto__alvo" r="20" />
+              <g class="loc-ponto__marca"><g class="loc-ponto__escala"><circle class="loc-ponto__anel" r="7" /><circle class="loc-ponto__nucleo" r="3" /></g></g>
+              <text class="loc-ponto__rotulo" x="13" y="-6">Iguatemi</text>
+            </g>
+            <g class="loc-ponto" data-ponto="farialima" transform="translate(157 278)">
+              <circle class="loc-ponto__alvo" r="20" />
+              <g class="loc-ponto__marca"><g class="loc-ponto__escala"><circle class="loc-ponto__anel" r="7" /><circle class="loc-ponto__nucleo" r="3" /></g></g>
+              <text class="loc-ponto__rotulo" x="-13" y="-8" text-anchor="end">Faria Lima</text>
+            </g>
+            <g class="loc-ponto" data-ponto="ibirapuera" transform="translate(514 344)">
+              <circle class="loc-ponto__alvo" r="20" />
+              <g class="loc-ponto__marca"><g class="loc-ponto__escala"><circle class="loc-ponto__anel" r="7" /><circle class="loc-ponto__nucleo" r="3" /></g></g>
+              <text class="loc-ponto__rotulo" x="14" y="-10">Ibirapuera</text>
+            </g>
+          </g>
+
+          <!-- a torre: ponto de latão com anel que pulsa devagar -->
+          <g class="loc-torre" transform="translate(318 318)">
+            <circle class="loc-torre__anel" r="9" />
+            <circle class="loc-torre__halo" r="13" />
+            <circle class="loc-torre__nucleo" r="6" />
+            <text class="loc-torre__nome" x="16" y="30">BUDAN</text>
+          </g>
+
+          <!-- norte -->
+          <g class="loc-norte" transform="translate(606 38)" aria-hidden="true">
+            <path d="M 0 -16 L 6 4 L 0 0 L -6 4 Z" />
+            <text y="22" text-anchor="middle">N</text>
+          </g>
+        </svg>
+        <figcaption class="loc-mapa__nota">Mapa ilustrativo. Tempos aproximados, sujeitos a trânsito.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <figure class="wrap loc-aerea">
+    <div class="foto loc-aerea__foto" data-foto>
+      <div data-parallax="40">
+        <img
+          src="./assets/bairro-budan-1200.webp"
+          srcset="./assets/bairro-budan-480.webp 480w, ./assets/bairro-budan-800.webp 800w, ./assets/bairro-budan-1200.webp 1200w, ./assets/bairro-budan-1670.webp 1670w"
+          sizes="(min-width: 1584px) 1440px, calc(100vw - 2 * clamp(20px, 4.5vw, 72px))"
+          width="1670"
+          height="940"
+          alt="Vista aérea do hotel: torre branca de varandas ovais e ajardinadas, cercada por ruas e copas de árvores (perspectiva ilustrativa)"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+    </div>
+    <figcaption class="loc-aerea__legenda">O hotel visto do alto (perspectiva ilustrativa)</figcaption>
+  </figure>
+</section>
+
+      <!-- ======================================================================
+     DOBRA 6 · INFORMAÇÕES (#ficha) · fundo linho
+     Foto da maquete (maquete-budan-*.webp), lista de informações práticas
+     (check-in, spa, estacionamento...) e o bloco "Reserve direto" com
+     os números 120 / 12 / 24h.
+     ====================================================================== -->
+<section id="ficha" class="fi" data-dobra="ficha" data-tema="claro" aria-labelledby="ficha-titulo">
+  <div class="fi-palco">
+    <div class="wrap grade-12 fi-grade">
+      <header class="cabeca fi-cabeca">
+        <p class="rotulo" data-reveal>Informações</p>
+        <h2 id="ficha-titulo" data-split>O que saber antes de chegar.</h2>
+      </header>
+
+      <figure class="fi-figura">
+        <div class="foto fi-foto" data-foto>
+          <div data-parallax="40">
+            <img
+              src="./assets/maquete-budan-768.webp"
+              srcset="./assets/maquete-budan-480.webp 480w, ./assets/maquete-budan-768.webp 768w"
+              sizes="(min-width: 1024px) min(38vw, 600px), calc(100vw - 40px)"
+              width="768"
+              height="960"
+              alt="Maquete física branca do hotel, com varandas ovais iluminadas por dentro e jardins, sobre uma mesa de madeira ao lado de plantas enroladas"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        </div>
+        <figcaption class="fi-legenda">Maquete física do hotel</figcaption>
+      </figure>
+
+      <dl class="ficha fi-lista" data-fi-lista>
+        <div>
+          <dt>Check-in</dt>
+          <dd>A partir das 15h <span class="fi-nota">entrada antecipada sob consulta</span></dd>
+        </div>
+        <div>
+          <dt>Check-out</dt>
+          <dd>Até as 12h <span class="fi-nota">late check-out sob consulta</span></dd>
+        </div>
+        <div>
+          <dt>Café da manhã</dt>
+          <dd>Incluído <span class="fi-nota">das 7h às 10h30</span></dd>
+        </div>
+        <div>
+          <dt>Spa</dt>
+          <dd>Das 7h às 22h <span class="fi-nota">3.800 m², tratamentos com hora marcada</span></dd>
+        </div>
+        <div>
+          <dt>Estacionamento</dt>
+          <dd>Valet incluído <span class="fi-nota">com recarga para carros elétricos</span></dd>
+        </div>
+        <div>
+          <dt>Animais</dt>
+          <dd>Pets de até 15 kg <span class="fi-nota">com aviso na reserva</span></dd>
+        </div>
+        <div>
+          <dt>Suítes</dt>
+          <dd>120 <span class="fi-nota">260 m², 340 m² e coberturas de 620 m²</span></dd>
+        </div>
+        <div>
+          <dt>Arquitetura</dt>
+          <dd>Estúdio Vão Arquitetura</dd>
+        </div>
+        <div>
+          <dt>Paisagismo</dt>
+          <dd>Raiz Paisagismo</dd>
+        </div>
+        <div>
+          <dt>Interiores</dt>
+          <dd>Casa Ateliê</dd>
+        </div>
+      </dl>
+
+      <div class="fi-arvo">
+        <div class="fi-arvo__texto">
+          <h3 class="fi-arvo__titulo" data-reveal>Reserve direto com o hotel</h3>
+          <p class="fi-arvo__apoio" data-reveal data-reveal-delay="0.08">
+            Pelo WhatsApp ou por e-mail, a recepção confirma a disponibilidade e já organiza o que você precisar:
+            berço na suíte, transfer do aeroporto, horário no spa.
+          </p>
+          <a class="link-seta fi-arvo__link" href="#contato" data-wa="ficha" data-reveal data-reveal-delay="0.16">
+            <span>Falar com a recepção</span>
+            <span class="sr-only">(WhatsApp, abre em nova aba)</span>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg>
+          </a>
+        </div>
+
+        <ul class="fi-dados" role="list">
+          <li class="fi-dado">
+            <span class="fi-dado__num" aria-hidden="true"><span data-contar="120">120</span></span>
+            <span class="fi-dado__rotulo" aria-hidden="true">Suítes-residência</span>
+            <span class="sr-only">120 suítes-residência</span>
+          </li>
+          <li class="fi-dado">
+            <span class="fi-dado__num" aria-hidden="true"><span data-contar="12">12</span></span>
+            <span class="fi-dado__rotulo" aria-hidden="true">Salas de tratamento no spa</span>
+            <span class="sr-only">12 salas de tratamento no spa</span>
+          </li>
+          <li class="fi-dado">
+            <span class="fi-dado__num" aria-hidden="true"><span data-contar="24">24</span><small>h</small></span>
+            <span class="fi-dado__rotulo" aria-hidden="true">De recepção, todos os dias</span>
+            <span class="sr-only">Recepção 24 horas, todos os dias</span>
+          </li>
+        </ul>
+        <p class="fi-arvo__nota">Dados de exemplo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <!-- ======================================================================
+     DOBRA 7 · RESERVAS (#contato) + RODAPÉ · fundo terra escura
+     Formulário: nome, check-in, check-out, suíte, hóspedes, observação.
+     Não envia nada a servidor: monta a mensagem e abre o WhatsApp.
+     Número e e-mail ficam no topo do budan-*.js (var e / var t).
+     Depois do formulário: endereço, recepção, WhatsApp e e-mail.
+     ====================================================================== -->
+<section id="contato" class="ct" data-dobra="contato" data-tema="escuro" aria-labelledby="contato-titulo">
+  <div class="ct-zona" data-tema-zona="claro" aria-hidden="true"></div>
+
+  <div class="wrap grade-12 ct-grade">
+    <header class="cabeca ct-cabeca">
+      <p class="rotulo" data-reveal>Reservas</p>
+      <h2 id="contato-titulo" data-split>Reserve sua estadia.</h2>
+      <p class="apoio" data-reveal data-reveal-delay="0.1">Preencha o pedido e envie pelo WhatsApp. A recepção responde todos os dias, das 7h às 23h, e confirma a reserva por lá.</p>
+    </header>
+
+    <form class="ct-form" novalidate aria-labelledby="ct-form-titulo" data-reveal="fade" data-reveal-delay="0.1">
+      <p class="ct-form__titulo" id="ct-form-titulo">Pedido de reserva</p>
+
+      <div class="ct-campo">
+        <label class="ct-rotulo" for="ct-nome">Seu nome</label>
+        <span class="ct-linha">
+          <input
+            class="ct-entrada"
+            id="ct-nome"
+            name="nome"
+            type="text"
+            autocomplete="name"
+            autocapitalize="words"
+            enterkeyhint="next"
+            required
+            aria-describedby="ct-nome-erro"
+          />
+        </span>
+        <p class="ct-erro" id="ct-nome-erro"></p>
+      </div>
+
+      <div class="ct-par ct-datas">
+        <div class="ct-campo">
+          <label class="ct-rotulo" for="ct-entrada">Check-in</label>
+          <span class="ct-linha">
+            <input class="ct-entrada ct-entrada--data" id="ct-entrada" name="entrada" type="date" />
+          </span>
+        </div>
+        <div class="ct-campo">
+          <label class="ct-rotulo" for="ct-saida">Check-out</label>
+          <span class="ct-linha">
+            <input class="ct-entrada ct-entrada--data" id="ct-saida" name="saida" type="date" aria-describedby="ct-saida-erro" />
+          </span>
+          <p class="ct-erro" id="ct-saida-erro"></p>
+        </div>
+      </div>
+
+      <fieldset class="ct-grupo">
+        <legend class="ct-rotulo">Suíte</legend>
+        <div class="ct-chips">
+          <label class="ct-chip"><input type="radio" name="tipologia" value="Suíte Ipê, 260 m²" /><span>Ipê, 260 m²</span></label>
+          <label class="ct-chip"><input type="radio" name="tipologia" value="Suíte Jequitibá, 340 m²" /><span>Jequitibá, 340 m²</span></label>
+          <label class="ct-chip"><input type="radio" name="tipologia" value="Cobertura Dossel, 620 m²" /><span>Cobertura Dossel, 620 m²</span></label>
+          <label class="ct-chip"><input type="radio" name="tipologia" value="Quero uma sugestão" /><span>Quero uma sugestão</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="ct-grupo">
+        <legend class="ct-rotulo">Hóspedes</legend>
+        <div class="ct-chips">
+          <label class="ct-chip"><input type="radio" name="hospedes" value="1 adulto" /><span>1</span></label>
+          <label class="ct-chip"><input type="radio" name="hospedes" value="2 adultos" /><span>2</span></label>
+          <label class="ct-chip"><input type="radio" name="hospedes" value="3 ou 4 pessoas" /><span>3 ou 4</span></label>
+          <label class="ct-chip"><input type="radio" name="hospedes" value="5 a 10 pessoas" /><span>5 a 10</span></label>
+        </div>
+      </fieldset>
+
+      <div class="ct-campo">
+        <label class="ct-rotulo" for="ct-observacao">Observação <span class="ct-opcional">opcional</span></label>
+        <span class="ct-linha">
+          <textarea
+            class="ct-entrada ct-entrada--texto"
+            id="ct-observacao"
+            name="observacao"
+            rows="3"
+            placeholder="Horário de chegada, ocasião especial, tratamento no spa…"
+            data-lenis-prevent
+          ></textarea>
+        </span>
+      </div>
+
+      <div class="ct-previa">
+        <p class="ct-previa__titulo">Prévia da mensagem</p>
+        <p class="ct-previa__texto" data-ct-previa>Olá, vim pelo site do BUDAN Hotel &amp; SPA e gostaria de fazer uma reserva.</p>
+      </div>
+
+      <div class="ct-envio">
+        <button class="btn btn--latao ct-enviar" type="submit">
+          <span class="btn__rotulo">Enviar pedido pelo WhatsApp</span>
+          <span class="btn__seta" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 8h10M9 4l4 4-4 4" /></svg></span>
+        </button>
+        <p class="ct-status" id="ct-status" role="status" aria-live="polite"></p>
+        <p class="ct-nota">O WhatsApp abre com a mensagem pronta. A reserva só vale depois da confirmação da recepção. Nada é guardado nesta página.</p>
+      </div>
+    </form>
+
+    <aside class="ct-info" aria-labelledby="ct-info-titulo" data-reveal data-reveal-delay="0.2">
+      <h3 class="sr-only" id="ct-info-titulo">Endereço e atendimento</h3>
+      <dl class="ct-dados">
+        <div>
+          <dt>Endereço</dt>
+          <dd>
+            <span class="ct-dados__valor">Rua Exemplo, 000, Jardim&nbsp;Europa, São&nbsp;Paulo&nbsp;–&nbsp;SP</span>
+            <a
+              class="link-seta ct-dados__seta"
+              href="https://www.google.com/maps/search/?api=1&amp;query=Jardim+Europa+S%C3%A3o+Paulo"
+              target="_blank"
+              rel="noopener"
+            >
+              <span>Como chegar</span>
+              <span class="sr-only">(Google Maps, abre em nova aba)</span>
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg>
+            </a>
+          </dd>
+        </div>
+        <div>
+          <dt>Recepção</dt>
+          <dd><span class="ct-dados__valor">24 horas, todos os dias</span><span class="ct-dados__nota">Reservas pelo WhatsApp das 7h às 23h</span></dd>
+        </div>
+        <div>
+          <dt>WhatsApp</dt>
+          <dd>
+            <a class="ct-link ct-dados__valor" href="#contato" data-wa="contato">(11) 90000-0000<span class="sr-only"> (abre em nova aba)</span></a>
+          </dd>
+        </div>
+        <div>
+          <dt>E-mail</dt>
+          <dd>
+            <a class="ct-link ct-dados__valor ct-dados__email" href="mailto:reservas@budanhotel.com.br" data-ct-email>reservas@budanhotel.com.br</a>
+          </dd>
+        </div>
+      </dl>
+    </aside>
+  </div>
+
+  <!-- ====================================================================
+       RODAPÉ · marca, navegação, voltar ao topo, linhas legais e o
+       BUDAN gigante cortado pela borda de baixo.
+       ==================================================================== -->
+  <footer class="ct-rod">
+    <div class="wrap ct-rod__wrap">
+      <div class="ct-rod__topo">
+        <div class="ct-rod__marca">
+          <p class="ct-rod__nome">BUDAN Hotel &amp; SPA</p>
+          <p class="ct-rod__arvo">Jardim Europa, São Paulo</p>
+        </div>
+
+        <nav class="ct-rod__nav" aria-label="Rodapé">
+          <ul class="ct-rod__lista" role="list">
+            <li><a class="ct-link" href="#conceito">O hotel</a></li>
+            <li><a class="ct-link" href="#plantas">Suítes</a></li>
+            <li><a class="ct-link" href="#lazer">Spa</a></li>
+            <li><a class="ct-link" href="#localizacao">Localização</a></li>
+            <li><a class="ct-link" href="#ficha">Informações</a></li>
+          </ul>
+        </nav>
+
+        <a class="link-seta ct-rod__subir" href="#topo">
+          <span>Voltar ao topo</span>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M8 13V3M4 7l4-4 4 4" /></svg>
+        </a>
+      </div>
+
+      <div class="ct-rod__legal">
+        <p>Imagens meramente ilustrativas. Áreas das suítes aproximadas.</p>
+        <p>BUDAN Hotelaria Ltda., CNPJ 00.000.000/0001-00 (exemplo)</p>
+        <p>Página de demonstração com dados de exemplo.</p>
+        <p>© 2026 BUDAN Hotel &amp; SPA</p>
+      </div>
+    </div>
+
+    <p class="ct-rod__wordmark" aria-hidden="true"><span class="ct-rod__wordmark-texto">BUDAN</span></p>
+  </footer>
+</section>
+
+<!-- Botão flutuante: aparece depois que o #topo sai da tela; some quando o
+     #contato entra, com o menu aberto (html.menu-aberto) e quando um botão
+     ou link de outra dobra passa por baixo dele. -->
+<div class="ct-flutua" data-ct-flutua>
+  <a class="btn btn--latao btn--pequeno ct-flutua__btn" href="#contato" data-wa="flutuante">
+    <span class="btn__rotulo">Reservar</span>
+    <span class="sr-only">(WhatsApp, abre em nova aba)</span>
+    <span class="btn__seta" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 8h10M9 4l4 4-4 4" /></svg></span>
+  </a>
+</div>
+
+    </main>
+  </body>
+</html>
