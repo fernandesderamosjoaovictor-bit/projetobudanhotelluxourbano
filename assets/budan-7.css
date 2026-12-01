@@ -309,3 +309,19 @@ img, video { -webkit-user-drag: none; }
   .lz-fim__lista li { padding-block: clamp(4px, 1svh, 9px); font-size: clamp(1rem, 0.7rem + 1.1svh, 1.375rem); }
   .lz-fim__btn { margin-top: clamp(4px, 1svh, 12px); }
 }
+
+/* ---------- Ouro laminado automático em telas de toque (celular e tablet)
+   O script adiciona .is-laminado quando o elemento entra na tela.
+   No computador (com cursor) essas regras não se aplicam. */
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  @media (hover: none), (pointer: coarse) {
+    .topo-titulo.is-laminado .topo-letra__in,
+    .ct-rod__wordmark.is-laminado .ct-rod__letra,
+    h2.is-laminado .split-line, h2.is-laminado:not(.is-split), h3.is-laminado,
+    .link-seta.is-laminado > span:not(.sr-only),
+    .nav-marca.is-laminado .nav-marca__nome { background-position: 100% 50%; }
+  }
+}
+@media (hover: none), (pointer: coarse) {
+  .btn--latao.is-laminado { background-image: var(--lamina-botao); background-size: 250% 100%; background-repeat: no-repeat; background-position: 100% 50%; }
+}

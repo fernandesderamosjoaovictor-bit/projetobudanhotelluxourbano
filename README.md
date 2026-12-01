@@ -107,6 +107,7 @@ Gradiente recortado no texto (`background-clip: text`) que desliza de `0%` para 
 Alvos: logotipo, letras do BUDAN do topo e do rodapé, H2 (linha a linha), H3, links de texto, menu, e o fundo dos botões `.btn--latao`.
 Variáveis: `--ouro-lamina` (texto, versão mais escura nas dobras claras), `--lamina-botao` (botões), `--lamina-t` (duração 1,15 s).
 Seleção de texto: letras douradas sem caixa (`::selection`).
+**Celular e tablet (telas de toque):** como não existe cursor, a lâmina passa sozinha quando o título ou o botão entra na tela e o elemento fica dourado (classe `.is-laminado`, adicionada pelo bloco final do `budan-6.js`; regras no fim do CSS). No computador continua no hover.
 Desliga sozinho em: alto contraste do Windows, impressão, navegador sem suporte; sem movimento em "reduzir movimento".
 
 ---
@@ -118,7 +119,9 @@ Bundle minificado do template (GSAP 3.15, ScrollTrigger, Lenis) + ajustes BUDAN.
 - `n={padrao:...}` · mensagens por botão
 - `function a(e={})` · texto da mensagem do formulário
 - `bdA={180:260,...}` · metragens das suítes
-- `data-src-retrato` / `data-src-paisagem` (no HTML) · vídeos do topo; o script escolhe pela orientação da tela e **não carrega vídeo** com "economia de dados" ativa ou em conexão 2G.
+- `data-src-retrato` / `data-src-paisagem` (no HTML) · vídeos do topo; o script escolhe pela orientação da tela (não carrega vídeo só em conexão 2G). O vídeo tem `autoplay` + `muted` + `playsinline`; se o aparelho bloquear a reprodução automática (iPhone em modo de pouca energia, navegador dentro de apps), ele começa no primeiro toque ou rolagem.
+- `bdNF` (função `Gc`) · menu do topo **fixo** em telas até 1023 px (celular e tablet); no computador ele se esconde ao descer e volta ao subir.
+- Bloco final `BUDAN · ouro laminado automático` · lâmina automática em telas de toque.
 
 ---
 
