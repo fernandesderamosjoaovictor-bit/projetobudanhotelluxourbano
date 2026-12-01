@@ -1,5 +1,7 @@
 # BUDAN Hotel & SPA · guia do site
 
+Site no ar: https://fernandesderamosjoaovictor-bit.github.io/projetobudanhotelluxourbano/
+
 Landing page de hotel de luxo, estática (HTML + CSS + JS, sem servidor).
 Abra `index.html` num servidor estático ou hospede a pasta inteira (Netlify, Vercel, Hostinger, S3, cPanel).
 Projeto fictício: todos os dados de contato e números são de exemplo.
@@ -15,7 +17,7 @@ Projeto fictício: todos os dados de contato e números são de exemplo.
 | Endereço | `index.html`, procure `Rua Exemplo` (3 lugares) e o link `google.com/maps` |
 | CNPJ e razão social | `index.html`, rodapé (`CNPJ 00.000.000/0001-00`) |
 | Avisos "dados de exemplo" | `index.html`, procure `exemplo` e `demonstração` e remova quando os dados forem reais |
-| Domínio | `index.html`, `<head>`: troque `./assets/og-budan.jpg` por endereço completo (`https://dominio.com.br/assets/og-budan.jpg`) e, se quiser, adicione `<link rel="canonical" href="https://dominio.com.br/">` |
+| Domínio | `index.html`, `<head>`: `og:url`, `og:image` e `canonical` apontam para o GitHub Pages; troque se usar domínio próprio |
 | Mensagens prontas do WhatsApp | `assets/budan-6.js`, objeto `n={padrao:..., topo:..., plantas:...}` (uma por botão, ligada pelo atributo `data-wa` no HTML) |
 
 ---

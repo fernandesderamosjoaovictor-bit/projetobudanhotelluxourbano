@@ -13,22 +13,35 @@
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:title" content="BUDAN Hotel &amp; SPA" />
     <meta property="og:description" content="Hotel e spa entre as árvores do Jardim Europa, em São Paulo." />
-    <meta property="og:image" content="./assets/og-budan.jpg" />
+    <meta property="og:url" content="https://fernandesderamosjoaovictor-bit.github.io/projetobudanhotelluxourbano/" />
+    <meta property="og:image" content="https://fernandesderamosjoaovictor-bit.github.io/projetobudanhotelluxourbano/assets/og-budan.jpg" />
+    <link rel="canonical" href="https://fernandesderamosjoaovictor-bit.github.io/projetobudanhotelluxourbano/" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <!-- Ao publicar no domínio final, troque os caminhos de og:image e
-         canonical por endereços completos (https://seudominio.com.br/...). -->
+    <!-- Endereços do GitHub Pages. Se usar domínio próprio, troque og:url,
+         og:image e canonical pelo novo endereço. -->
     <link rel="icon" href="./assets/favicon-budan.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
     <link rel="preload" href="./assets/boska-variable.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./assets/instrument-sans-latin-wght-normal-BbzFLZTg.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./assets/cormorant-garamond-latin-wght-normal-CUoBjw-S.woff2" as="font" type="font/woff2" crossorigin />
     <!-- Antes da pintura: liga os estados iniciais das animações. Se o JS de
          movimento não subir em 8s, desliga, para nada ficar invisível. -->
     <script>
       (function () {
         var h = document.documentElement;
         h.classList.add('js');
+        // Sempre abrir do topo: o navegador restaurava a rolagem antes de as
+        // animações montarem a página e ela abria no meio de uma transição.
+        if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+        // Link direto para uma seção (#contato etc.): a página monta do topo e
+        // o script rola até a seção depois que as animações estiverem prontas.
+        if (location.hash) {
+          window.__bdHash = location.hash;
+          history.replaceState(null, '', location.pathname + location.search);
+        }
+        window.scrollTo(0, 0);
         if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
           h.classList.add('js-motion');
           setTimeout(function () {
@@ -49,8 +62,8 @@
         "checkoutTime": "12:00"
       }
     </script>
-    <script type="module" crossorigin src="./assets/budan-6.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/budan-7.css">
+    <script type="module" crossorigin src="./assets/budan-6.js?v=9"></script>
+    <link rel="stylesheet" crossorigin href="./assets/budan-7.css?v=9">
   </head>
   <body>
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -1155,19 +1168,13 @@
               <li>Hammam e sauna seca</li>
               <li>Fitness de 600 m²</li>
               <li>Cinema com 24 lugares</li>
-              <li>Salão de jogos e simulador de golfe</li>
+              <li>Jogos e simulador de golfe</li>
               <li>Kids club</li>
               <li>Rooftop bar</li>
-              <li>Adega com sala de degustação</li>
+              <li>Adega e degustação</li>
               <li>Biblioteca</li>
               <li>Pet friendly</li>
             </ul>
-            <a class="btn btn--latao lz-fim__btn" data-wa="lazer" href="#contato">
-              <span class="btn__rotulo">Agendar tratamento no spa</span>
-              <span class="btn__seta" aria-hidden="true"
-                ><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 8h10M9 4l4 4-4 4" /></svg
-              ></span>
-            </a>
           </div>
         </li>
       </ol>
