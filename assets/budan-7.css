@@ -325,3 +325,6 @@ img, video { -webkit-user-drag: none; }
 @media (hover: none), (pointer: coarse) {
   .btn--latao.is-laminado { background-image: var(--lamina-botao); background-size: 250% 100%; background-repeat: no-repeat; background-position: 100% 50%; }
 }
+
+/* Plantas sem a bússola (N) */
+.pl-bussola { display: none; }
